@@ -127,6 +127,38 @@
       "premiereDate": "2026-12-02",
       "sourceUrl": "https://www.instagram.com/frt.entertainment/p/DeD1H3bnzwE/",
       "checkedAt": "2026-11-10T11:56:00Z"
+    },
+    {
+      "id": "villain-star",
+      "name": "Villain Star",
+      "network": "iQIYI",
+      "platforms": [
+        "iQIYI"
+      ],
+      "premiereDate": null,
+      "sourceUrl": "https://x.com/iQIYI_Thailand/status/2118605636493861204",
+      "checkedAt": "2026-11-16T07:30:00Z",
+      "sourceProvider": "official"
+    },
+    {
+      "id": "love-trap",
+      "name": "Love Trap",
+      "network": "",
+      "platforms": [],
+      "premiereDate": null,
+      "sourceUrl": "https://x.com/hometown_TH/status/2120799793379528735",
+      "checkedAt": "2026-11-16T07:30:00Z",
+      "sourceProvider": "official"
+    },
+    {
+      "id": "my-sugar-lady",
+      "name": "My Sugar Lady",
+      "network": "Channel 3",
+      "platforms": [],
+      "premiereDate": null,
+      "sourceUrl": "https://x.com/Ch3Thailand_33/status/2120079011669836079",
+      "checkedAt": "2026-11-16T07:30:00Z",
+      "sourceProvider": "official"
     }
   ],
   "events": [
@@ -348,6 +380,57 @@
       "sourceUrl": "https://x.com/Khomkhlang_STH/status/2119793732056908116",
       "checkedAt": "2026-11-10T11:56:00Z",
       "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "third-person:ep:10",
+      "seriesId": "third-person",
+      "episode": 10,
+      "airsAt": "2026-11-21T15:25:00Z",
+      "date": "2026-11-21",
+      "kind": "episode",
+      "sourceUrl": "https://pbs.twimg.com/media/HW_KiyuakAAEubT.jpg",
+      "checkedAt": "2026-11-16T07:30:00Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "built-in-love:ep:6",
+      "seriesId": "built-in-love",
+      "episode": 6,
+      "airsAt": "2026-11-25T13:30:00Z",
+      "date": "2026-11-25",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/wabisabiTH/status/2102725466373464369",
+      "checkedAt": "2026-11-16T07:30:00Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3788528/built-in-love-1x06-episode-6",
+      "sourceProvider": "official"
+    },
+    {
+      "id": "love-on-hire:ep:7",
+      "seriesId": "love-on-hire",
+      "episode": 7,
+      "airsAt": "2026-11-26T13:00:00Z",
+      "date": "2026-11-26",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/LoveOnHire",
+      "checkedAt": "2026-11-16T07:30:00Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3780798/love-on-hire-1x07-episode-7",
+      "sourceProvider": "official"
+    },
+    {
+      "id": "under-her-rules:ep:4",
+      "seriesId": "under-her-rules",
+      "episode": 4,
+      "airsAt": "2026-11-28T13:00:00Z",
+      "date": "2026-11-28",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/MGIBeyond/status/2103084608183296422",
+      "checkedAt": "2026-11-16T07:30:00Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3807390/under-her-rules-1x04-episode-4",
       "sourceProvider": "official"
     }
   ]
