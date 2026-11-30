@@ -1775,12 +1775,14 @@ export const archiveDramas = [
     "endDate": "",
     "weekday": "周六",
     "episodes": 0,
-    "status": "待播",
+    "status": "播出中",
     "company": "S Class Entertainment",
     "platforms": [
-      "Channel 3HD"
+      "Channel 3HD",
+      "3Plus",
+      "WeTV"
     ],
-    "summary": "公司老板 Chama 对新入职会计 Nilmookda 一见钟情，匿名送花示好，却被对方误以为遭到跟踪。",
+    "summary": "一向说一不二的老板 Chama 遇上新秘书 Nilmookda。工作上的交锋，让两人的关系渐渐越出办公室。",
     "image": "assets/archive/posters/my-boss-i-love-you.webp",
     "width": 800,
     "height": 1200,
@@ -1824,13 +1826,15 @@ export const archiveDramas = [
     "episodes": 0,
     "status": "待播",
     "company": "Century UU Thailand",
-    "platforms": [],
+    "platforms": [
+      "WeTV"
+    ],
     "summary": "卧底 Rin 潜入一家网络安全公司，调查涉嫌犯罪的总裁。越接近目标，她越难把感情排除在任务之外。",
     "image": "assets/archive/posters/love-above-the-clouds.webp",
     "width": 1000,
     "height": 563,
     "focus": "50% 35%",
-    "sourceUrl": "https://www.youtube.com/watch?v=bw9TWxqpDqk",
+    "sourceUrl": "https://www.youtube.com/watch?v=l5pjDOkwN38",
     "imageSourceUrl": "https://i.ytimg.com/vi/bw9TWxqpDqk/maxresdefault.jpg"
   },
   {
@@ -1911,6 +1915,62 @@ export const archiveDramas = [
     "focus": "50% 35%",
     "sourceUrl": "https://x.com/iQIYI_Thailand/status/2118302846986924136",
     "imageSourceUrl": "https://pbs.twimg.com/media/HWW5NdtaAAApgse.jpg?name=orig"
+  },
+  {
+    "id": "tok-truan",
+    "year": "2027",
+    "title": "Tok Truan",
+    "titleEn": "Tok Truan",
+    "aliases": [
+      "ตอกตรวน"
+    ],
+    "startDate": "",
+    "endDate": "",
+    "releaseWindow": "预计 2027 年",
+    "releaseWindowSource": "https://x.com/LuxuriousWW/status/2125921973738021020",
+    "weekday": "",
+    "episodes": 0,
+    "status": "待播",
+    "company": "Star Hunter Entertainment",
+    "platforms": [
+      "WeTV"
+    ],
+    "summary": "护士 Lom 回到故乡，遇见与已故好友长得一模一样的 Ratha。两人逐渐靠近，也揭开了一桩与交换灵魂有关的秘密。",
+    "image": "assets/archive/posters/tok-truan.webp",
+    "width": 1280,
+    "height": 720,
+    "focus": "32% 40%",
+    "sourceUrl": "https://www.youtube.com/watch?v=qNvqmEdvNng",
+    "imageSourceUrl": "https://i.ytimg.com/vi/qNvqmEdvNng/maxresdefault.jpg"
+  },
+  {
+    "id": "khom-khlang-2",
+    "year": "2027",
+    "title": "镇灵 2",
+    "titleEn": "Khom Khlang 2",
+    "aliases": [
+      "ข่มขลัง 2 ภาค ข่มนาง",
+      "ข่มนาง",
+      "Khom Nang"
+    ],
+    "startDate": "",
+    "endDate": "",
+    "releaseWindow": "预计 2027 年",
+    "releaseWindowSource": "https://x.com/LuxuriousWW/status/2125921973738021020",
+    "weekday": "",
+    "episodes": 0,
+    "status": "待播",
+    "company": "Star Hunter Entertainment",
+    "platforms": [
+      "WeTV"
+    ],
+    "summary": "《镇灵》续作。数名掌握法术的人相继离奇身亡，Bulan 带领门下弟子，与法师 In 一同调查背后的黑暗势力。",
+    "image": "assets/archive/posters/khom-khlang-2.webp",
+    "width": 1280,
+    "height": 720,
+    "focus": "27% 40%",
+    "sourceUrl": "https://www.youtube.com/watch?v=PpXgl4QnI9k",
+    "imageSourceUrl": "https://i.ytimg.com/vi/PpXgl4QnI9k/maxresdefault.jpg"
   }
 ].map((drama) => ({
   ...drama,

@@ -1,5 +1,7 @@
 // Names are identifiers, not prose. Unverified names keep their source spelling.
 export const verifiedSeries = [
+  { id: 'tok-truan', en: 'Tok Truan', th: 'ตอกตรวน', aliases: ['Tok Truan', 'ตอกตรวน'], source: 'https://www.youtube.com/watch?v=qNvqmEdvNng' },
+  { id: 'khom-khlang-2', zh: '镇灵 2', en: 'Khom Khlang 2', th: 'ข่มขลัง 2 ภาค ข่มนาง', aliases: ['镇灵 2', 'Khom Khlang 2', 'Khom Nang', 'ข่มขลัง 2 ภาค ข่มนาง', 'ข่มนาง'], source: 'https://www.youtube.com/watch?v=PpXgl4QnI9k' },
   {"id": "love-above-the-clouds", "en": "Love Above the Clouds", "th": "ลวงรักเกมเหนือเมฆ", "aliases": ["Love Above the Clouds", "ลวงรักเกมเหนือเมฆ"], "source": "https://www.youtube.com/watch?v=bw9TWxqpDqk"},
   {"id": "sweet-bond", "en": "Sweet Bond", "th": "พันธะหวาน", "aliases": ["Sweet Bond", "พันธะหวาน"], "source": "https://x.com/iQIYI_Thailand/status/2118629499063640137"},
   {"id": "starlight-girls", "en": "Starlight Girls", "th": "Starlight Girls", "aliases": ["Starlight Girls"], "source": "https://www.youtube.com/watch?v=fm6Vdcvu8Yw"},

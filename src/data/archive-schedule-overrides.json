@@ -112,10 +112,13 @@
       "id": "my-boss-i-love-you",
       "name": "My Boss, I Love You",
       "network": "Channel 3HD",
-      "platforms": [],
+      "platforms": [
+        "3Plus",
+        "WeTV"
+      ],
       "premiereDate": "2026-11-28",
-      "sourceUrl": "https://www.youtube.com/watch?v=uXpZBnvfVj8",
-      "checkedAt": "2026-11-10T11:56:00Z"
+      "sourceUrl": "https://x.com/Ch3Thailand_33/status/2121906057802813907",
+      "checkedAt": "2026-11-30T02:06:14.960Z"
     },
     {
       "id": "buy-my-boss",
@@ -257,8 +260,8 @@
       "airsAt": "2026-11-28T15:30:00Z",
       "date": "2026-11-28",
       "kind": "premiere",
-      "sourceUrl": "https://www.youtube.com/watch?v=uXpZBnvfVj8",
-      "checkedAt": "2026-11-10T11:56:00Z",
+      "sourceUrl": "https://x.com/WeTVThailand/status/2126700141226660155",
+      "checkedAt": "2026-11-30T02:06:14.960Z",
       "needsReview": false,
       "sourceProvider": "official"
     },
@@ -273,6 +276,84 @@
       "checkedAt": "2026-11-10T11:56:00Z",
       "needsReview": false,
       "sourceProvider": "official"
+    },
+    {
+      "id": "built-in-love:ep:7",
+      "seriesId": "built-in-love",
+      "episode": 7,
+      "airsAt": "2026-12-02T13:30:00Z",
+      "date": "2026-12-02",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=nLUGPmoh8vs",
+      "sourceProvider": "official",
+      "checkedAt": "2026-11-30T02:06:14.960Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3788529/built-in-love-1x07-episode-7"
+    },
+    {
+      "id": "love-on-hire:ep:8",
+      "seriesId": "love-on-hire",
+      "episode": 8,
+      "airsAt": "2026-12-03T13:00:00Z",
+      "date": "2026-12-03",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=F1l1mAvSmZo",
+      "sourceProvider": "official",
+      "checkedAt": "2026-11-30T02:06:14.960Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3780799/love-on-hire-1x08-episode-8"
+    },
+    {
+      "id": "under-her-rules:ep:5",
+      "seriesId": "under-her-rules",
+      "episode": 5,
+      "airsAt": "2026-12-05T13:00:00Z",
+      "date": "2026-12-05",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=BLMhoPuab40",
+      "sourceProvider": "official",
+      "checkedAt": "2026-11-30T02:06:14.960Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3807391/under-her-rules-1x05-episode-5"
+    },
+    {
+      "id": "built-in-love:ep:8",
+      "seriesId": "built-in-love",
+      "episode": 8,
+      "airsAt": "2026-12-09T13:30:00Z",
+      "date": "2026-12-09",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=nLUGPmoh8vs",
+      "sourceProvider": "official",
+      "checkedAt": "2026-11-30T02:06:14.960Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3788531/built-in-love-1x08-episode-8"
+    },
+    {
+      "id": "love-on-hire:ep:9",
+      "seriesId": "love-on-hire",
+      "episode": 9,
+      "airsAt": "2026-12-10T13:00:00Z",
+      "date": "2026-12-10",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=F1l1mAvSmZo",
+      "sourceProvider": "official",
+      "checkedAt": "2026-11-30T02:06:14.960Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3780800/love-on-hire-1x09-episode-9"
+    },
+    {
+      "id": "under-her-rules:ep:6",
+      "seriesId": "under-her-rules",
+      "episode": 6,
+      "airsAt": "2026-12-12T13:00:00Z",
+      "date": "2026-12-12",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=BLMhoPuab40",
+      "sourceProvider": "official",
+      "checkedAt": "2026-11-30T02:06:14.960Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3807393/under-her-rules-1x06-episode-6"
     },
     {
       "id": "love-bound:ep:1",
