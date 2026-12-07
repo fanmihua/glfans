@@ -2,6 +2,7 @@
 export const archiveMainCastById = {
   "tok-truan": ["Anda Anunta Teavirat", "Lookkaew Kamollak Sangsubsin"],
   "khom-khlang-2": ["Bint Sireethorn Leearamwat", "Puinoon Warangsiri Tanajarusworaphat"],
+  "lucky-one": ["Zara Rada Sommer", "Arhoung Nattawadee Pipobpornchai"],
   "love-above-the-clouds": ["Thisa Varitthisa Limthammahisorn", "Anna Sueangam-iam", "Ploy Chermarn Boonyasak"],
   "sweet-bond": ["Apple Lapisara Intarasut", "Mim Panthita Jencharoentham"],
   "starlight-girls": ["แพรว (MINDY)", "ต้นหอม (Persona)", "ไอลีน (MINDY)", "สุพรีม (Persona)", "เชอแตม (411)", "ซีซาร์ (Persona)"],

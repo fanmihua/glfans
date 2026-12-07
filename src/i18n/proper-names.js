@@ -1,5 +1,7 @@
 // Names are identifiers, not prose. Unverified names keep their source spelling.
 export const verifiedSeries = [
+  { id: 'lucky-one', en: 'Lucky One: When Heaven Sent You', th: 'ที่ฟ้ามาโปรด', aliases: ['Lucky One', 'Lucky One: When Heaven Sent You', 'ที่ฟ้ามาโปรด'], source: 'https://x.com/WeTVThailand/status/2125887704349204879' },
+  { id: 'buy-my-boss', zh: '爱情买卖', en: 'Buy My Boss', th: 'จ้างรักเจ้านาย', aliases: ['爱情买卖', '她的私心交易', 'Buy My Boss', 'จ้างรักเจ้านาย'], source: 'https://www.iq.com/play/buy-my-boss-episode-1-x1oxg6tyx4?lang=en_us' },
   { id: 'tok-truan', en: 'Tok Truan', th: 'ตอกตรวน', aliases: ['Tok Truan', 'ตอกตรวน'], source: 'https://www.youtube.com/watch?v=qNvqmEdvNng' },
   { id: 'khom-khlang-2', zh: '镇灵 2', en: 'Khom Khlang 2', th: 'ข่มขลัง 2 ภาค ข่มนาง', aliases: ['镇灵 2', 'Khom Khlang 2', 'Khom Nang', 'ข่มขลัง 2 ภาค ข่มนาง', 'ข่มนาง'], source: 'https://www.youtube.com/watch?v=PpXgl4QnI9k' },
   {"id": "love-above-the-clouds", "en": "Love Above the Clouds", "th": "ลวงรักเกมเหนือเมฆ", "aliases": ["Love Above the Clouds", "ลวงรักเกมเหนือเมฆ"], "source": "https://www.youtube.com/watch?v=bw9TWxqpDqk"},

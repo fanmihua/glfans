@@ -1794,21 +1794,23 @@ export const archiveDramas = [
     "year": "2026",
     "title": "爱情买卖",
     "titleEn": "Buy My Boss",
+    "aliases": ["她的私心交易", "จ้างรักเจ้านาย"],
     "startDate": "2026-12-02",
     "endDate": "",
     "weekday": "周三",
-    "episodes": 0,
-    "status": "待播",
+    "episodes": 8,
+    "status": "播出中",
     "company": "FRT Entertainment",
     "platforms": [
+      "iQIYI",
       "YouTube"
     ],
-    "summary": "破产又失恋的应届生 Manfan 雇人陪伴自己，入职后才发现对方正是新老板 Issara。",
+    "summary": "服装厂老板 Manfan 因一场牵涉前任 Iris 的版权官司破产。她一度不再相信爱情，直到遇见温柔的性工作者 Araya。",
     "image": "assets/archive/posters/buy-my-boss.webp",
     "width": 800,
     "height": 1200,
     "focus": "50% 32%",
-    "sourceUrl": "https://www.instagram.com/frt.entertainment/p/DeD1H3bnzwE/"
+    "sourceUrl": "https://www.iq.com/play/buy-my-boss-episode-1-x1oxg6tyx4?lang=en_us"
   },
   {
     "id": "love-above-the-clouds",
@@ -1971,6 +1973,29 @@ export const archiveDramas = [
     "focus": "27% 40%",
     "sourceUrl": "https://www.youtube.com/watch?v=PpXgl4QnI9k",
     "imageSourceUrl": "https://i.ytimg.com/vi/PpXgl4QnI9k/maxresdefault.jpg"
+  },
+  {
+    "id": "lucky-one",
+    "year": "2027",
+    "title": "Lucky One: When Heaven Sent You",
+    "titleEn": "Lucky One: When Heaven Sent You",
+    "aliases": ["Lucky One", "ที่ฟ้ามาโปรด"],
+    "startDate": "",
+    "endDate": "",
+    "releaseWindow": "预计 2027 年",
+    "releaseWindowSource": "https://www.ryt9.com/s/prg/12861181",
+    "weekday": "",
+    "episodes": 0,
+    "status": "待播",
+    "company": "COPY A BANGKOK",
+    "platforms": ["WeTV"],
+    "summary": "初入职场的 Khao Fang 阴差阳错接下一份照顾 Liz 的工作。Liz 来历成谜，自称失去了记忆。",
+    "image": "assets/archive/posters/lucky-one.webp",
+    "width": 960,
+    "height": 1200,
+    "focus": "50% 38%",
+    "sourceUrl": "https://x.com/WeTVThailand/status/2125887704349204879",
+    "imageSourceUrl": "https://pbs.twimg.com/media/HYCrl_MaAAEegdS.jpg?name=orig"
   }
 ].map((drama) => ({
   ...drama,
