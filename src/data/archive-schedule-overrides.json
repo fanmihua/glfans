@@ -125,12 +125,11 @@
       "name": "Buy My Boss",
       "network": "iQIYI",
       "platforms": [
-        "iQIYI",
-        "YouTube"
+        "iQIYI"
       ],
       "premiereDate": "2026-12-02",
-      "sourceUrl": "https://x.com/iQIYI_Thailand/status/2128096845197168811",
-      "checkedAt": "2026-12-07T01:57:57.548Z"
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z"
     },
     {
       "id": "villain-star",
@@ -267,14 +266,98 @@
       "sourceProvider": "official"
     },
     {
-      "id": "buy-my-boss:premiere",
+      "id": "buy-my-boss:ep:1",
       "seriesId": "buy-my-boss",
-      "episode": null,
+      "episode": 1,
       "airsAt": "2026-12-02T12:00:00Z",
       "date": "2026-12-02",
-      "kind": "premiere",
-      "sourceUrl": "https://x.com/iQIYI_Thailand/status/2128096845197168811",
-      "checkedAt": "2026-12-07T01:57:57.548Z",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "buy-my-boss:ep:2",
+      "seriesId": "buy-my-boss",
+      "episode": 2,
+      "airsAt": "2026-12-09T12:00:00Z",
+      "date": "2026-12-09",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "buy-my-boss:ep:3",
+      "seriesId": "buy-my-boss",
+      "episode": 3,
+      "airsAt": "2026-12-16T12:00:00Z",
+      "date": "2026-12-16",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "buy-my-boss:ep:4",
+      "seriesId": "buy-my-boss",
+      "episode": 4,
+      "airsAt": "2026-12-23T12:00:00Z",
+      "date": "2026-12-23",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "buy-my-boss:ep:5",
+      "seriesId": "buy-my-boss",
+      "episode": 5,
+      "airsAt": "2026-12-30T12:00:00Z",
+      "date": "2026-12-30",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "buy-my-boss:ep:6",
+      "seriesId": "buy-my-boss",
+      "episode": 6,
+      "airsAt": "2027-01-06T12:00:00Z",
+      "date": "2027-01-06",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "buy-my-boss:ep:7",
+      "seriesId": "buy-my-boss",
+      "episode": 7,
+      "airsAt": "2027-01-13T12:00:00Z",
+      "date": "2027-01-13",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
+      "needsReview": false,
+      "sourceProvider": "official"
+    },
+    {
+      "id": "buy-my-boss:ep:8",
+      "seriesId": "buy-my-boss",
+      "episode": 8,
+      "airsAt": "2027-01-20T12:00:00Z",
+      "date": "2027-01-20",
+      "kind": "episode",
+      "sourceUrl": "https://x.com/BuyMyBoss/status/2127995405115826643",
+      "checkedAt": "2026-12-08T01:08:33.182Z",
       "needsReview": false,
       "sourceProvider": "official"
     },
