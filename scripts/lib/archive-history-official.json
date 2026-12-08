@@ -189,5 +189,185 @@
         "sourceUrl": "https://www.thaipbs.or.th/program/MhomPedSawan/episodes/106254"
       }
     ]
+  },
+  {
+    "seriesId": "frozen-valentine",
+    "sourceProvider": "WeTV",
+    "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13",
+    "checkedAt": "2026-12-08T01:27:46.314Z",
+    "network": "WeTV",
+    "sourceTimeZone": "Asia/Bangkok",
+    "episodes": [
+      {
+        "episode": 1,
+        "date": "2026-02-12",
+        "airsAt": "2026-02-12T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/n4101d2khb5"
+      },
+      {
+        "episode": 2,
+        "date": "2026-02-19",
+        "airsAt": "2026-02-19T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/s41013w4pmi"
+      },
+      {
+        "episode": 3,
+        "date": "2026-02-26",
+        "airsAt": "2026-02-26T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/i41011q6l9k"
+      },
+      {
+        "episode": 4,
+        "date": "2026-03-05",
+        "airsAt": "2026-03-05T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/k4101y0lfh7"
+      },
+      {
+        "episode": 5,
+        "date": "2026-03-12",
+        "airsAt": "2026-03-12T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/c4101jifw1i"
+      },
+      {
+        "episode": 6,
+        "date": "2026-03-19",
+        "airsAt": "2026-03-19T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/a4102hxkpya"
+      },
+      {
+        "episode": 7,
+        "date": "2026-03-26",
+        "airsAt": "2026-03-26T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/r4102xstu5s"
+      },
+      {
+        "episode": 8,
+        "date": "2026-03-26",
+        "airsAt": "2026-03-26T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/x4102y8o5cl"
+      },
+      {
+        "episode": 9,
+        "date": "2026-04-02",
+        "airsAt": "2026-04-02T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/x4102k5jo0k"
+      },
+      {
+        "episode": 10,
+        "date": "2026-04-09",
+        "airsAt": "2026-04-09T13:30:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/v41025css8h"
+      }
+    ]
+  },
+  {
+    "seriesId": "shock-me-girls",
+    "sourceProvider": "TikTok",
+    "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561",
+    "checkedAt": "2026-12-08T01:31:38.903Z",
+    "network": "TikTok",
+    "sourceTimeZone": "Asia/Bangkok",
+    "episodes": [
+      {
+        "episode": 1,
+        "date": "2026-02-28",
+        "airsAt": "2026-02-28T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561"
+      },
+      {
+        "episode": 2,
+        "date": "2026-03-01",
+        "airsAt": "2026-03-01T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7611920930880720145"
+      },
+      {
+        "episode": 3,
+        "date": "2026-03-07",
+        "airsAt": "2026-03-07T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7614422254922829063"
+      },
+      {
+        "episode": 4,
+        "date": "2026-03-08",
+        "airsAt": "2026-03-08T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7614522043094256917"
+      },
+      {
+        "episode": 5,
+        "date": "2026-03-14",
+        "airsAt": "2026-03-14T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7617082284331617556"
+      },
+      {
+        "episode": 6,
+        "date": "2026-03-15",
+        "airsAt": "2026-03-15T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7617436912004893960"
+      },
+      {
+        "episode": 7,
+        "date": "2026-03-21",
+        "airsAt": "2026-03-21T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7619688849639263508"
+      },
+      {
+        "episode": 8,
+        "date": "2026-03-22",
+        "airsAt": "2026-03-22T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7619985526858337552"
+      },
+      {
+        "episode": 9,
+        "date": "2026-04-04",
+        "airsAt": "2026-04-04T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7624799542168308993"
+      },
+      {
+        "episode": 10,
+        "date": "2026-04-05",
+        "airsAt": "2026-04-05T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7624984138382167297"
+      }
+    ]
+  },
+  {
+    "seriesId": "shock-me-girls-season-2",
+    "sourceProvider": "TikTok",
+    "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508",
+    "checkedAt": "2026-12-08T01:31:38.903Z",
+    "network": "TikTok",
+    "sourceTimeZone": "Asia/Bangkok",
+    "episodes": [
+      {
+        "episode": 1,
+        "date": "2026-11-28",
+        "airsAt": "2026-11-28T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508"
+      },
+      {
+        "episode": 2,
+        "date": "2026-11-29",
+        "airsAt": "2026-11-29T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713145222913477908"
+      },
+      {
+        "episode": 3,
+        "date": "2026-12-04",
+        "airsAt": "2026-12-04T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7715017500299283733"
+      },
+      {
+        "episode": 4,
+        "date": "2026-12-05",
+        "airsAt": "2026-12-05T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7715674026722577684"
+      },
+      {
+        "episode": 5,
+        "date": "2026-12-06",
+        "airsAt": "2026-12-06T13:00:00.000Z",
+        "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7715674877184789812"
+      }
+    ]
   }
 ]

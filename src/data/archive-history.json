@@ -497,7 +497,7 @@
         "WeTV"
       ],
       "premiereDate": "2026-02-12",
-      "sourceUrl": "https://www.tvmaze.com/shows/90052/frozen-valentine"
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13"
     },
     {
       "id": "play-park",
@@ -691,6 +691,26 @@
       ],
       "premiereDate": "2024-11-17",
       "sourceUrl": "https://www.thaipbs.or.th/program/MhomPedSawan"
+    },
+    {
+      "id": "shock-me-girls",
+      "name": "Shock Me Girls",
+      "network": "TikTok",
+      "platforms": [
+        "TikTok"
+      ],
+      "premiereDate": "2026-02-28",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561"
+    },
+    {
+      "id": "shock-me-girls-season-2",
+      "name": "Shock Me Girls Season 2",
+      "network": "TikTok",
+      "platforms": [
+        "TikTok"
+      ],
+      "premiereDate": "2026-11-28",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508"
     }
   ],
   "events": [
@@ -5590,11 +5610,11 @@
       "seriesId": "frozen-valentine",
       "episode": 1,
       "date": "2026-02-12",
-      "airsAt": null,
+      "airsAt": "2026-02-12T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/n4101d2khb5",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3533263/frozen-valentine-1x01-episode-1",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -5662,11 +5682,11 @@
       "seriesId": "frozen-valentine",
       "episode": 2,
       "date": "2026-02-19",
-      "airsAt": null,
+      "airsAt": "2026-02-19T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/s41013w4pmi",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549258/frozen-valentine-1x02-episode-2",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -5758,11 +5778,11 @@
       "seriesId": "frozen-valentine",
       "episode": 3,
       "date": "2026-02-26",
-      "airsAt": null,
+      "airsAt": "2026-02-26T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/i41011q6l9k",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549259/frozen-valentine-1x03-episode-3",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -5814,6 +5834,18 @@
       "needsReview": false
     },
     {
+      "id": "shock-me-girls:ep:1",
+      "seriesId": "shock-me-girls",
+      "episode": 1,
+      "date": "2026-02-28",
+      "airsAt": "2026-02-28T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
       "id": "the-earth:ep:6",
       "seriesId": "the-earth",
       "episode": 6,
@@ -5823,6 +5855,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3532356/4-elements-the-earth-1x06-episode-6",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls:ep:2",
+      "seriesId": "shock-me-girls",
+      "episode": 2,
+      "date": "2026-03-01",
+      "airsAt": "2026-03-01T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7611920930880720145",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     },
     {
@@ -5842,11 +5886,11 @@
       "seriesId": "frozen-valentine",
       "episode": 4,
       "date": "2026-03-05",
-      "airsAt": null,
+      "airsAt": "2026-03-05T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/k4101y0lfh7",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549260/frozen-valentine-1x04-episode-4",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -5898,6 +5942,18 @@
       "needsReview": false
     },
     {
+      "id": "shock-me-girls:ep:3",
+      "seriesId": "shock-me-girls",
+      "episode": 3,
+      "date": "2026-03-07",
+      "airsAt": "2026-03-07T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7614422254922829063",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
       "id": "the-earth:ep:7",
       "seriesId": "the-earth",
       "episode": 7,
@@ -5907,6 +5963,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3532357/4-elements-the-earth-1x07-episode-7",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls:ep:4",
+      "seriesId": "shock-me-girls",
+      "episode": 4,
+      "date": "2026-03-08",
+      "airsAt": "2026-03-08T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7614522043094256917",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     },
     {
@@ -5938,11 +6006,11 @@
       "seriesId": "frozen-valentine",
       "episode": 5,
       "date": "2026-03-12",
-      "airsAt": null,
+      "airsAt": "2026-03-12T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/c4101jifw1i",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549261/frozen-valentine-1x05-episode-5",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -5994,6 +6062,18 @@
       "needsReview": false
     },
     {
+      "id": "shock-me-girls:ep:5",
+      "seriesId": "shock-me-girls",
+      "episode": 5,
+      "date": "2026-03-14",
+      "airsAt": "2026-03-14T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7617082284331617556",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
       "id": "the-earth:ep:8",
       "seriesId": "the-earth",
       "episode": 8,
@@ -6003,6 +6083,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3532358/4-elements-the-earth-1x08-episode-8",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls:ep:6",
+      "seriesId": "shock-me-girls",
+      "episode": 6,
+      "date": "2026-03-15",
+      "airsAt": "2026-03-15T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7617436912004893960",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     },
     {
@@ -6034,11 +6126,11 @@
       "seriesId": "frozen-valentine",
       "episode": 6,
       "date": "2026-03-19",
-      "airsAt": null,
+      "airsAt": "2026-03-19T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/a4102hxkpya",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549262/frozen-valentine-1x06-episode-6",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -6078,6 +6170,18 @@
       "needsReview": false
     },
     {
+      "id": "shock-me-girls:ep:7",
+      "seriesId": "shock-me-girls",
+      "episode": 7,
+      "date": "2026-03-21",
+      "airsAt": "2026-03-21T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7619688849639263508",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
       "id": "the-water:ep:1",
       "seriesId": "the-water",
       "episode": 1,
@@ -6087,6 +6191,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3552393/4-elements-the-water-1x01-episode-1",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls:ep:8",
+      "seriesId": "shock-me-girls",
+      "episode": 8,
+      "date": "2026-03-22",
+      "airsAt": "2026-03-22T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7619985526858337552",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     },
     {
@@ -6154,11 +6270,11 @@
       "seriesId": "frozen-valentine",
       "episode": 7,
       "date": "2026-03-26",
-      "airsAt": null,
+      "airsAt": "2026-03-26T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/r4102xstu5s",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549263/frozen-valentine-1x07-episode-7",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -6166,11 +6282,11 @@
       "seriesId": "frozen-valentine",
       "episode": 8,
       "date": "2026-03-26",
-      "airsAt": null,
+      "airsAt": "2026-03-26T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/x4102y8o5cl",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549264/frozen-valentine-1x08-episode-8",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -6286,11 +6402,11 @@
       "seriesId": "frozen-valentine",
       "episode": 9,
       "date": "2026-04-02",
-      "airsAt": null,
+      "airsAt": "2026-04-02T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/x4102k5jo0k",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549265/frozen-valentine-1x09-episode-9",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -6330,6 +6446,18 @@
       "needsReview": false
     },
     {
+      "id": "shock-me-girls:ep:9",
+      "seriesId": "shock-me-girls",
+      "episode": 9,
+      "date": "2026-04-04",
+      "airsAt": "2026-04-04T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7624799542168308993",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
       "id": "the-water:ep:3",
       "seriesId": "the-water",
       "episode": 3,
@@ -6339,6 +6467,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3552395/4-elements-the-water-1x03-episode-3",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls:ep:10",
+      "seriesId": "shock-me-girls",
+      "episode": 10,
+      "date": "2026-04-05",
+      "airsAt": "2026-04-05T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7624984138382167297",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     },
     {
@@ -6406,11 +6546,11 @@
       "seriesId": "frozen-valentine",
       "episode": 10,
       "date": "2026-04-09",
-      "airsAt": null,
+      "airsAt": "2026-04-09T13:30:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13/v41025css8h",
       "kind": "episode",
-      "sourceUrl": "https://www.tvmaze.com/episodes/3549266/frozen-valentine-1x10-episode-10",
-      "sourceProvider": "tvmaze",
-      "checkedAt": "2026-09-04T13:40:30.670Z",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-08T01:27:46.314Z",
       "needsReview": false
     },
     {
@@ -7671,6 +7811,66 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3577198/4-elements-the-fire-1x08-episode-8",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:1",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 1,
+      "date": "2026-11-28",
+      "airsAt": "2026-11-28T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:2",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 2,
+      "date": "2026-11-29",
+      "airsAt": "2026-11-29T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713145222913477908",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:3",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 3,
+      "date": "2026-12-04",
+      "airsAt": "2026-12-04T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7715017500299283733",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:4",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 4,
+      "date": "2026-12-05",
+      "airsAt": "2026-12-05T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7715674026722577684",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:5",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 5,
+      "date": "2026-12-06",
+      "airsAt": "2026-12-06T13:00:00.000Z",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7715674877184789812",
+      "kind": "episode",
+      "sourceProvider": "TikTok",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     }
   ]

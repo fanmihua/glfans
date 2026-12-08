@@ -45,13 +45,24 @@ test('reviewed counts and postponed finales stay aligned with published evidence
   assert.equal(byId.mate.endDate, '2025-02-18');
 });
 
-test('conflicting distribution dates are not presented as verified archive or calendar facts', () => {
-  const drama = archiveDramas.find(d => d.id === 'frozen-valentine');
+test('unresolved finale dates stay hidden while confirmed earlier episodes remain visible', async () => {
+  const drama = archiveDramas.find(work => work.id === 'queendom');
   assert.equal(drama.endDate, null);
   assert.equal(formatArchiveRange(drama), '播出日期口径待核实');
-  const data = { series: [], events: [1,2,10].map(episode => ({id:`frozen-valentine:ep:${episode}`,seriesId:'frozen-valentine',episode,date:'2026-02-12',needsReview:false})) };
-  const merged = mergeCalendarData(data, {series:[],events:[]});
-  assert.equal(merged.events.find(e => e.episode === 1).needsReview, true);
-  assert.equal(merged.events.find(e => e.episode === 10).needsReview, true);
-  assert.equal(merged.events.find(e => e.episode === 2).needsReview, false);
+  const history = await read('../src/data/archive-history.json');
+  const events = mergeCalendarData(history, { series: [], events: [] }).events.filter(event => event.seriesId === drama.id);
+  assert.equal(events.at(-1).needsReview, true);
+  assert.equal(events[0].needsReview, false);
+});
+
+test('Frozen Valentine uses the WeTV release including its premiere, double episode and finale', async () => {
+  const drama = archiveDramas.find(work => work.id === 'frozen-valentine');
+  assert.equal(formatArchiveRange(drama), '2026.02.12 — 2026.04.09');
+  const history = await read('../src/data/archive-history.json');
+  const schedule = await read('../src/data/archive-schedule.json');
+  const episodes = mergeCalendarData(history, schedule).events.filter(event => event.seriesId === drama.id && !event.needsReview);
+  assert.deepEqual(episodes.map(event => event.episode), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  assert.equal(episodes[0].date, drama.startDate);
+  assert.equal(episodes.at(-1).date, drama.endDate);
+  assert.deepEqual(episodes.filter(event => event.date === '2026-03-26').map(event => event.episode), [7, 8]);
 });

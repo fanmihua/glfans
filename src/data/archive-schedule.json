@@ -543,6 +543,16 @@
       "sourceUrl": "https://x.com/Ch3Thailand_33/status/2120079011669836079",
       "checkedAt": "2026-11-16T07:30:00Z",
       "sourceProvider": "official"
+    },
+    {
+      "id": "shock-me-girls-season-2",
+      "name": "Shock Me Girls Season 2",
+      "network": "TikTok",
+      "platforms": [
+        "TikTok"
+      ],
+      "premiereDate": "2026-11-28",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508"
     }
   ],
   "events": [
@@ -1972,6 +1982,18 @@
       "dateSourceUrl": "https://www.tvmaze.com/episodes/3780800/love-on-hire-1x09-episode-9"
     },
     {
+      "id": "shock-me-girls-season-2:ep:6",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 6,
+      "date": "2026-12-11",
+      "airsAt": "2026-12-11T13:00:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://ppwshop.com/pages/thai-bl-gl-calendar",
+      "sourceProvider": "Photocard Pulls Weekly",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
       "id": "love-me-to-hurt-me:ep:6",
       "seriesId": "love-me-to-hurt-me",
       "episode": 6,
@@ -1997,6 +2019,18 @@
       "dateSourceUrl": "https://www.tvmaze.com/episodes/3807393/under-her-rules-1x06-episode-6"
     },
     {
+      "id": "shock-me-girls-season-2:ep:7",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 7,
+      "date": "2026-12-12",
+      "airsAt": "2026-12-12T13:00:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://ppwshop.com/pages/thai-bl-gl-calendar",
+      "sourceProvider": "Photocard Pulls Weekly",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
       "id": "oxytoxin:ep:6",
       "seriesId": "oxytoxin",
       "episode": 6,
@@ -2006,6 +2040,29 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3794395/oxytoxin-1x06-episode-6",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-11-10T12:16:41.234Z",
+      "needsReview": false
+    },
+    {
+      "id": "my-boss-i-love-you:ep:3",
+      "seriesId": "my-boss-i-love-you",
+      "episode": 3,
+      "date": "2026-12-12",
+      "airsAt": "2026-12-12T15:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://glspotlight.com/airing",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:8",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 8,
+      "date": "2026-12-13",
+      "airsAt": "2026-12-13T13:00:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://ppwshop.com/pages/thai-bl-gl-calendar",
+      "sourceProvider": "Photocard Pulls Weekly",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     },
     {
@@ -2093,6 +2150,17 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3794396/oxytoxin-1x07-episode-7",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-11-10T12:16:41.234Z",
+      "needsReview": false
+    },
+    {
+      "id": "my-boss-i-love-you:ep:4",
+      "seriesId": "my-boss-i-love-you",
+      "episode": 4,
+      "date": "2026-12-19",
+      "airsAt": "2026-12-19T15:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://glspotlight.com/airing?week=next",
+      "checkedAt": "2026-12-08T01:31:38.903Z",
       "needsReview": false
     },
     {

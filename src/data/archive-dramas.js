@@ -1050,9 +1050,9 @@ export const archiveDramas = [
     "year": "2026",
     "title": "冰冻情人节",
     "titleEn": "Frozen Valentine",
-    "startDate": "2026-02-14",
-    "endDate": "2026-04-18",
-    "weekday": "周六",
+    "startDate": "2026-02-12",
+    "endDate": "2026-04-09",
+    "weekday": "周四",
     "episodes": 10,
     "status": "已完结",
     "company": "COPY A BANGKOK",
@@ -1064,7 +1064,33 @@ export const archiveDramas = [
     "width": 800,
     "height": 1200,
     "focus": "50% 32%",
-    "sourceUrl": "https://glspotlight.com/series/frozen-valentine"
+    "sourceUrl": "https://wetv.vip/en/play/me58s2kxqbv0z13",
+    "airingNote": "日历按 WeTV 未删减版收录。MCOT 电视版于 2 月 14 日首播。"
+  },
+  {
+    "id": "shock-me-girls",
+    "year": "2026",
+    "title": "Shock Me Girls",
+    "titleEn": "Shock Me Girls",
+    "aliases": [
+      "รักช็อตใจ ยัยช็อตฟีล"
+    ],
+    "startDate": "2026-02-28",
+    "endDate": "2026-04-05",
+    "weekday": "周六、周日",
+    "episodes": 10,
+    "status": "已完结",
+    "company": "Independent Film (iAM)",
+    "platforms": [
+      "TikTok"
+    ],
+    "summary": "Georgie 为了追到 Tawan，请 Mintra 帮自己改变形象，两人却渐渐亲近。",
+    "image": "assets/archive/posters/shock-me-girls.webp",
+    "width": 800,
+    "height": 1000,
+    "focus": "50% 35%",
+    "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561",
+    "imageSourceUrl": "https://coloverse48.com/Event/ShockMeGirls/official/Shock_Me_Girls_Poster.jpg"
   },
   {
     "id": "play-park",
@@ -1765,6 +1791,31 @@ export const archiveDramas = [
     "sourceUrl": "https://www.iq.com/album/love-bound-2026-24t2h7s82i5?lang=en_us",
     "airingNote": "制作方公布的电视排期共 8 集，爱奇艺页面标注 10 集。此处按电视排期收录。",
     "imageSourceUrl": "https://pbs.twimg.com/media/HWW5n_faAAAro96.jpg?name=orig"
+  },
+  {
+    "id": "shock-me-girls-season-2",
+    "year": "2026",
+    "title": "Shock Me Girls Season 2",
+    "titleEn": "Shock Me Girls Season 2",
+    "aliases": [
+      "รักช็อตใจ ยัยช็อตฟีล 2"
+    ],
+    "startDate": "2026-11-28",
+    "endDate": "",
+    "weekday": "周五、周六、周日",
+    "episodes": null,
+    "status": "播出中",
+    "company": "Independent Film (iAM)",
+    "platforms": [
+      "TikTok"
+    ],
+    "summary": "新学期开始，Mona 加入了女孩们的故事。",
+    "image": "assets/archive/posters/shock-me-girls-season-2.webp",
+    "width": 800,
+    "height": 1000,
+    "focus": "50% 35%",
+    "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508",
+    "imageSourceUrl": "https://coloverse48.com/Event/ShockMeGirls/official/Shock_Me_Girls_2_Official_Poster.jpg"
   },
   {
     "id": "my-boss-i-love-you",
