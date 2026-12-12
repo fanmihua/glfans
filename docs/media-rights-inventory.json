@@ -1,6 +1,6 @@
 {
   "policyVersion": "2026-09-02",
-  "generatedAt": "2026-11-10T12:05:37.048Z",
+  "generatedAt": "2026-12-12T19:18:30.209Z",
   "feedbackUrl": "https://github.com/fanmihua/glfans/issues/new?template=rights-feedback.yml",
   "statusDefinitions": {
     "source-audit-required": "公开前仍需核对原始来源、权利主体与使用边界；默认关闭下载。",
@@ -8,10 +8,10 @@
     "user-authorized-design": "用户已明确选择并授权用于本站的设计装饰；不自动开放下载或第三方复用。"
   },
   "summary": {
-    "total": 409,
+    "total": 494,
     "home": 7,
     "articleImages": 135,
-    "memes": 124,
+    "memes": 209,
     "radioTracks": 12,
     "cpImages": 130,
     "aboutImages": 1
@@ -3793,6 +3793,1196 @@
       },
       "sourceCollection": "11月新增（用户提供）",
       "sourceName": "IMG_8042.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-fe368e815f18",
+      "path": "assets/fan-memes/ccd7fd4adc48ec83a5553462.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8133.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-defd11181cda",
+      "path": "assets/fan-memes/ce5f140f57cc79d8e9fbda53.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8135.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-bdec3955fdc7",
+      "path": "assets/fan-memes/a31af7ede7287453ac52c976.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8136.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-00b7ad648045",
+      "path": "assets/fan-memes/2493aae8551f9997a5cfa9ad.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8137.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-70b127b44579",
+      "path": "assets/fan-memes/63264f440a5a1dfcb90b445e.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8138.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-9d9dbcc2e74e",
+      "path": "assets/fan-memes/24e3ae9b6b793875a3472ec7.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8139.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-5cae0e12a88e",
+      "path": "assets/fan-memes/7225bd9e65949f027a9e22fa.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8140.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-d5490b0e09c6",
+      "path": "assets/fan-memes/aee2579b02869a3c240bc0ba.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8141.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-1afe74bcb07b",
+      "path": "assets/fan-memes/db02d857947513976ba699b4.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8245.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-37d2bc4b6087",
+      "path": "assets/fan-memes/2092bc3e3357faca272554f8.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8240.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-3cb6014a2f48",
+      "path": "assets/fan-memes/a7b7ecb8585ba0bd83ec7a34.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8241.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-91d04df1a5a9",
+      "path": "assets/fan-memes/8b9553e883be640bd125d724.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8243.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-52c270870726",
+      "path": "assets/fan-memes/ceddcb2cda8bbaed7407d443.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8244.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-d82b713ff0bf",
+      "path": "assets/fan-memes/6c8319f947c5f973ea8bf08b.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8246.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-c177dd8604fe",
+      "path": "assets/fan-memes/e0c62d47960df9dc1bb36321.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8247.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-a62d2ca76ddb",
+      "path": "assets/fan-memes/61dfd37975eede6962ba24e6.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8248.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-691d10e7ee47",
+      "path": "assets/fan-memes/a90e0883a65afc5b83763894.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8249.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-f61f117c52ad",
+      "path": "assets/fan-memes/68404000433aec6cafbe4d59.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8250.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-1b1fd1f08f61",
+      "path": "assets/fan-memes/ae408c2bf85201db417462f5.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8251.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-8c0873c36683",
+      "path": "assets/fan-memes/9c03416c7ec97a80dfbef77e.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8252.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-31802e809ede",
+      "path": "assets/fan-memes/02792f8031046221d27a3e38.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8253.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-da956dc59063",
+      "path": "assets/fan-memes/a04b6c9d3d30afadc36b401c.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8254.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-5dcf96b39d10",
+      "path": "assets/fan-memes/02c74b42064a4ca7d559ad2d.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8255.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-3ed4e434d479",
+      "path": "assets/fan-memes/ac4e555f0b47691f79eca820.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8256.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-40f9227dbe11",
+      "path": "assets/fan-memes/2719be73b66732ed4d3d8c34.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8257.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-872d85b860f2",
+      "path": "assets/fan-memes/593f0289e44997f3166b88cf.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8258.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-97af135d826b",
+      "path": "assets/fan-memes/d84a241f00674f1c5c6e9a3c.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8259.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-9d3bc1176029",
+      "path": "assets/fan-memes/935f3908a543e8cfb69c63ca.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8260.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-78d82570f693",
+      "path": "assets/fan-memes/3604dab8b5706d81324c7532.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8261.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-76d3ec620948",
+      "path": "assets/fan-memes/cf77061f104af559814df224.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8262.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-f318ce9a5281",
+      "path": "assets/fan-memes/3972afe818239277b3e31956.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8263.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-945f858ac792",
+      "path": "assets/fan-memes/d350c3019216b73addf7b3ce.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8264.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-327cb781e29c",
+      "path": "assets/fan-memes/c7e860241f0c2e2026b7ffa9.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8265.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-b59b8bfa7f49",
+      "path": "assets/fan-memes/de80b8835d6461280eab0006.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8266.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-04c501bd79fa",
+      "path": "assets/fan-memes/a4710ef875ebb50ad63da9ed.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8267.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-b63149c779fa",
+      "path": "assets/fan-memes/ca4a351e717675645977d439.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8268.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-1934665a100a",
+      "path": "assets/fan-memes/5b8d437a3980c8d72137628a.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8269.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-f782dcdd42c0",
+      "path": "assets/fan-memes/0925227223dd451b54fdca7c.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8271.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-121bb1c7be1b",
+      "path": "assets/fan-memes/6425eae290b2dddba93aeeae.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8272.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-dca5f39541d7",
+      "path": "assets/fan-memes/2faa9c6fbb7baefecfcbf464.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8273.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-ec582a88101e",
+      "path": "assets/fan-memes/a26ad6873a5783e9ba6742b4.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8274.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-5ded6a434233",
+      "path": "assets/fan-memes/91bf335d772f846d705896ab.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8275.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-d9b6233a10d9",
+      "path": "assets/fan-memes/7e5fd91417ba98a9d1f24e59.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8276.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-8427827738ff",
+      "path": "assets/fan-memes/93cbb3fb99d44ff853f82cfe.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8277.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-18876b5fb613",
+      "path": "assets/fan-memes/7fe7f4f48048c1a2ad71b7a0.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8278.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-1433639bab7f",
+      "path": "assets/fan-memes/9dae538c857f71c52ee57714.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8279.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-be29773ba207",
+      "path": "assets/fan-memes/0ad25ec5824115114952cbfe.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8280.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-aadbc017fcea",
+      "path": "assets/fan-memes/c248dfb75ff812de918a90be.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8281.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-f18859c3813b",
+      "path": "assets/fan-memes/a457f479859bc4edd2205893.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8282.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-af6cd2c8d37b",
+      "path": "assets/fan-memes/e0da782da8d26d04539629d5.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8283.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-402cee579ee0",
+      "path": "assets/fan-memes/a75d81b2b61db1b9ed330c69.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8284.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-21ee8a1b94a1",
+      "path": "assets/fan-memes/5783827c329904b5584e1dc9.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8285.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-a555ae034628",
+      "path": "assets/fan-memes/cc38073ed63586f0798184a8.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8286.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-fae499a2a38e",
+      "path": "assets/fan-memes/4c6f22fec1a90c66135126ad.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8288.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-560c1b83b718",
+      "path": "assets/fan-memes/5af9118d4cdb4627b0e139f6.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8289.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-fcf4c5be5f44",
+      "path": "assets/fan-memes/a7ce5da49911ef82f0f97891.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8290.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-d860a6639026",
+      "path": "assets/fan-memes/3c08cc2342091d5b9d6129b8.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8291.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-f5ba82428a72",
+      "path": "assets/fan-memes/1acf3d0161ef1103dc786a0b.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8294.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-7c8ab64cce2e",
+      "path": "assets/fan-memes/2733066e873402a66a2cfe1c.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8295.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-1018934134c7",
+      "path": "assets/fan-memes/25c1c0d2532bce1dc05c0349.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8296.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-e315f671c2d0",
+      "path": "assets/fan-memes/6d90acb956e7eda24852b990.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8297.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-08a8f4115d8c",
+      "path": "assets/fan-memes/915e8bd1a818cb6bd228bfb8.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8298.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-73ca13f7f635",
+      "path": "assets/fan-memes/93cab6f38400cd46a08205f2.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8299.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-7bb5e3cf41eb",
+      "path": "assets/fan-memes/d19eb80f0b7525a07d9ecc85.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8300.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-204e24163b4c",
+      "path": "assets/fan-memes/cb10723d82a4ebbc493f79b0.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8301.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-d068378ea0bd",
+      "path": "assets/fan-memes/349215ee6cfe55654fce63b7.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8302.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-920e0cee028e",
+      "path": "assets/fan-memes/24eb7867befd859a97566d01.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8303.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-6f3dee3a4f1e",
+      "path": "assets/fan-memes/b98092ab5d6538b8b20a3da6.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8304.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-477032dc406d",
+      "path": "assets/fan-memes/6a0a9d37208bab0b9023fa11.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8305.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-0d65db1078a1",
+      "path": "assets/fan-memes/de54afe68307f8feea82a6d1.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8306.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-b7ea8e94c628",
+      "path": "assets/fan-memes/c199b31e168812cd3cf7ddfb.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8307.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-ba8097f26fcc",
+      "path": "assets/fan-memes/07f049eac835abfa1400e6d0.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8308.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-4c0aa4a32c3f",
+      "path": "assets/fan-memes/d9aa58fbb0b4214e0ed6d8c7.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8309.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-52068d47335a",
+      "path": "assets/fan-memes/746953e64c22d330dedb6117.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8310.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-ec7d5bcc03e8",
+      "path": "assets/fan-memes/bf442d39de2084f26611468c.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8311.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-08484d0a6332",
+      "path": "assets/fan-memes/8849ab2b0d5d7abf6fda939d.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8312.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-3d409f7698ca",
+      "path": "assets/fan-memes/20e81458addd076f48961dda.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8314.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-c583c8484a0f",
+      "path": "assets/fan-memes/5ed5682076477cc836a6101c.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8315.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-399166a66844",
+      "path": "assets/fan-memes/e04704165ce16d5659419930.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8318.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-7ab6fec63f26",
+      "path": "assets/fan-memes/123233352c68611f9b129249.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8320.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-7a56c3a58784",
+      "path": "assets/fan-memes/bb73ade42e4defc7afcf6d32.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8321.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-e1e02ae2ffd2",
+      "path": "assets/fan-memes/751f829b62f19f8265713673.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8322.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-cf6316ea79cf",
+      "path": "assets/fan-memes/0ef6d0b818bb0d4eaf4154c8.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8242.jpg",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-9cb22b81b6d9",
+      "path": "assets/fan-memes/490e5eab3c83dc82c7794d36.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8323.JPG",
+      "sourceUrl": null,
+      "rightsStatus": "source-audit-required",
+      "publicDownload": false
+    },
+    {
+      "id": "meme:local-1a8160301167",
+      "path": "assets/fan-memes/89bf5937da36906400387e97.webp",
+      "category": "third-party-meme",
+      "context": {
+        "kind": "meme-pool",
+        "slug": "user-supplied"
+      },
+      "sourceCollection": "12月新增（用户提供）",
+      "sourceName": "IMG_8324.jpg",
       "sourceUrl": null,
       "rightsStatus": "source-audit-required",
       "publicDownload": false

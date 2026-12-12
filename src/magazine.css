@@ -295,13 +295,21 @@ body { color: var(--plum); background: var(--paper); }
   aspect-ratio: 1.52;
   min-height: 0;
   margin-top: 6px;
-  background: url("/assets/repo-hero-note-collage-v3.webp") center / 100% 100% no-repeat;
-  filter: drop-shadow(0 12px 14px rgba(9, 9, 9, 0.1));
   transform: rotate(0.5deg);
-  transition: filter 320ms ease, transform 420ms cubic-bezier(0.2, 0.75, 0.18, 1);
+  transition: transform 420ms cubic-bezier(0.2, 0.75, 0.18, 1);
 }
 
-.hero-reading-note:hover { filter: drop-shadow(0 18px 18px rgba(9, 9, 9, 0.16)); transform: translateY(-7px) rotate(-0.45deg); }
+.hero-reading-note::before {
+  position: absolute;
+  inset: 0;
+  background: url("/assets/repo-hero-note-collage-v3.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 12px 14px rgba(9, 9, 9, 0.1));
+  content: "";
+  transition: filter 320ms ease;
+}
+
+.hero-reading-note:hover { transform: translateY(-7px) rotate(-0.45deg); }
+.hero-reading-note:hover::before { filter: drop-shadow(0 18px 18px rgba(9, 9, 9, 0.16)); }
 
 .hero-reading-note > div {
   position: absolute;
@@ -381,63 +389,26 @@ body { color: var(--plum); background: var(--paper); }
 }
 
 .repo-index-note {
-  display: grid;
   width: min(1380px, 90vw);
-  margin: 0 auto 54px;
-  padding: 30px 0 26px;
-  grid-template-columns: minmax(300px, 360px) 1fr;
-  align-items: center;
-  justify-content: start;
-  gap: clamp(20px, 2.2vw, 28px);
-  border-top: 0;
+  margin: 0 auto 42px;
+  padding: 24px 0 18px;
+  color: var(--plum-soft);
+  font-size: clamp(12px, 1.3vw, 15px);
+  line-height: 1.5;
 }
 
-.repo-index-note-heading > span {
-  display: block;
-  margin-bottom: 12px;
+.repo-index-note-label {
+  margin-inline-end: 8px;
   color: var(--pink);
-  font-size: 8px;
+  font-size: .72em;
   font-weight: var(--text-weight-strong);
-  letter-spacing: .18em;
+  letter-spacing: .12em;
+  white-space: nowrap;
 }
 
-.repo-index-note-heading h2 {
-  margin: 0;
-  font-family: var(--headline);
-  max-width: 14em;
-  font-size: clamp(23px, 2vw, 32px);
+.repo-index-note strong {
+  color: var(--pink);
   font-weight: var(--text-weight-strong);
-  letter-spacing: -.025em;
-  line-height: 1.16;
-}
-
-.repo-index-note-heading h2 strong { color: var(--pink); font-weight: inherit; }
-
-.repo-pending-copy {
-  display: grid;
-  grid-template-columns: auto repeat(2, max-content);
-  align-items: center;
-  justify-self: end;
-  gap: clamp(20px, 2.6vw, 34px);
-  text-align: right;
-}
-
-.repo-pending-copy > span { color: var(--pink); font-size: 11px; font-weight: var(--text-weight-strong); letter-spacing: .12em; white-space: nowrap; }
-.repo-pending-copy p { position: relative; display: grid; min-width: 0; margin: 0; padding-right: 16px; gap: 8px; }
-.repo-pending-copy p::before { position: absolute; top: .48em; right: 0; width: 6px; height: 6px; background: var(--pink); content: ""; transform: rotate(12deg); }
-.repo-pending-copy strong { font-size: clamp(17px, 1.5vw, 23px); font-weight: var(--text-weight-strong); }
-.repo-pending-copy small { color: var(--plum-soft); font-size: 9px; font-weight: var(--text-weight-regular); letter-spacing: .08em; }
-
-@media (max-width: 700px) {
-  .repo-index-note {
-    width: calc(100% - 44px);
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .repo-index-note-heading h2 br { display: none; }
-  .repo-pending-copy { width: 100%; grid-template-columns: 1fr 1fr; gap: 24px 18px; }
-  .repo-pending-copy > span { grid-column: 1 / -1; }
 }
 
 .collection-card,
@@ -2091,17 +2062,6 @@ body { color: var(--plum); background: var(--paper); }
   .repo-film-strip { grid-template-columns: 20px 1fr 20px; gap: 7px; }
   .repo-film-frames { grid-template-columns: repeat(6, 120px); overflow: hidden; }
   .collection-index { grid-template-columns: 1fr; }
-
-  .repo-index-note {
-    width: calc(100% - 44px);
-    margin-bottom: 38px;
-    padding-top: 24px;
-    grid-template-columns: 1fr;
-    gap: 4px;
-  }
-  .repo-index-note h2 { font-size: 30px; }
-  .repo-index-note > p { margin-top: 12px; }
-  .repo-index-note > small { margin-top: 14px; line-height: 1.7; }
 
   .collection-card,
   .collection-card:nth-child(n) {

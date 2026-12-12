@@ -173,6 +173,7 @@ function CollectionFacts({ xml }) {
 
 export function ColumnIndex() {
   const articleCount = columnData.collections.reduce((total, collection) => total + collection.articles.filter(article => !article.hidden).length, 0);
+  const [beforeCount, afterCount] = t("已收录 {0} 篇泰百 REPO 及二创文章").split("{0}");
   return (
     <>
       <section className="column-index-hero">
@@ -223,17 +224,10 @@ export function ColumnIndex() {
         )))}
       </section>
 
-      <section className="repo-index-note" aria-labelledby="repo-index-note-title">
-        <div className="repo-index-note-heading">
-          <span>{t("ARCHIVE NOTE")}</span>
-          <h2 id="repo-index-note-title">{getLocale() === 'zh' ? <><span className="repo-index-note-title-line">目前包含已有泰百repo</span><span className="repo-index-note-title-line">及二创类文章<span className="repo-index-note-title-total">共<strong>{articleCount}</strong>篇：</span></span></> : t('目前包含已有泰百repo及二创类文章共{0}篇：', [articleCount])}</h2>
-        </div>
-        <div className="repo-pending-copy">
-          <span>{t("待更新：")}</span>
-          <p><strong>{t("宿敌恋人")}</strong><small>{t("ep9-ep10")}</small></p>
-          <p><strong>{t("月下之影")}</strong><small>{t("片段")}</small></p>
-        </div>
-      </section>
+      <p className="repo-index-note">
+        <span className="repo-index-note-label">{t("ARCHIVE NOTE")}</span>{" "}
+        {beforeCount}<strong>{articleCount}</strong>{afterCount}
+      </p>
 
     </>
   );

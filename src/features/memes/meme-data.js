@@ -51,3 +51,25 @@ export const memeGameCriticalAssets = [
 ];
 
 export const memeCaptureDeck = memeCollection;
+
+const memesByRecency = [...memeCaptureDeck].reverse().sort((first, second) =>
+  (second.addedBatch ?? "").localeCompare(first.addedBatch ?? "")
+  || (second.addedAt ?? "").localeCompare(first.addedAt ?? ""),
+);
+const memeBatches = new Map();
+for (const meme of memesByRecency) {
+  // Older imports only have a collection label and were appended to the catalog.
+  const batch = meme.addedBatch ?? meme.sourceCollection ?? "";
+  if (!memeBatches.has(batch)) memeBatches.set(batch, []);
+  memeBatches.get(batch).push(meme);
+}
+
+export const initialMemes = memesByRecency.slice(0, 4);
+
+export function pickUncapturedMeme(capturedFilms) {
+  const capturedMemeIds = new Set(capturedFilms.map((meme) => meme.id));
+  for (const batch of memeBatches.values()) {
+    const candidates = batch.filter((meme) => !capturedMemeIds.has(meme.id));
+    if (candidates.length) return candidates[Math.floor(Math.random() * candidates.length)];
+  }
+}

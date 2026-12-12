@@ -1,15 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { withBase } from "../../lib/assets.js";
 import { observeElementResize } from "../../lib/browser-compat.js";
-import { memeGameCriticalAssets, memeCaptureDeck } from "./meme-data.js";
+import { initialMemes, memeCaptureDeck, memeGameCriticalAssets, pickUncapturedMeme } from "./meme-data.js";
 
 let memeGameAssetsPrimed = false;
-
-function pickUncapturedMeme(capturedFilms) {
-  const capturedMemeIds = new Set(capturedFilms.map((meme) => meme.id));
-  const candidates = memeCaptureDeck.filter((meme) => !capturedMemeIds.has(meme.id));
-  return candidates[Math.floor(Math.random() * candidates.length)];
-}
 
 function createFilm(sourceMeme, captureNumber) {
   const capturedAt = new Date();
@@ -24,13 +18,7 @@ function createFilm(sourceMeme, captureNumber) {
 }
 
 function createInitialFilms() {
-  const films = [];
-  while (films.length < 2) {
-    const meme = pickUncapturedMeme(films);
-    if (!meme) break;
-    films.push(createFilm(meme, films.length + 1));
-  }
-  return films;
+  return initialMemes.map((meme, index) => createFilm(meme, index + 1));
 }
 
 function preloadMemeAsset(assetPath) {

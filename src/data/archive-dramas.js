@@ -1888,6 +1888,7 @@ export const archiveDramas = [
     "width": 1000,
     "height": 563,
     "focus": "50% 35%",
+    "previewFocus": "6% 50%",
     "sourceUrl": "https://www.youtube.com/watch?v=l5pjDOkwN38",
     "imageSourceUrl": "https://i.ytimg.com/vi/bw9TWxqpDqk/maxresdefault.jpg"
   },
@@ -1994,6 +1995,7 @@ export const archiveDramas = [
     "width": 1280,
     "height": 720,
     "focus": "32% 40%",
+    "previewFocus": "13.5% 50%",
     "sourceUrl": "https://www.youtube.com/watch?v=qNvqmEdvNng",
     "imageSourceUrl": "https://i.ytimg.com/vi/qNvqmEdvNng/maxresdefault.jpg"
   },
@@ -2023,6 +2025,7 @@ export const archiveDramas = [
     "width": 1280,
     "height": 720,
     "focus": "27% 40%",
+    "previewFocus": "8.5% 50%",
     "sourceUrl": "https://www.youtube.com/watch?v=PpXgl4QnI9k",
     "imageSourceUrl": "https://i.ytimg.com/vi/PpXgl4QnI9k/maxresdefault.jpg"
   },
