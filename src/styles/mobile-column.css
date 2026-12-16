@@ -80,37 +80,6 @@
     width: calc(100% - 44px);
     margin-bottom: 30px;
     padding: 18px 0 24px;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
-    text-align: left;
-  }
-  .repo-index-note-heading > span { margin-bottom: 10px; }
-  .repo-index-note .repo-index-note-heading h2 {
-    max-width: 20em;
-    font-size: 22px;
-    line-height: 1.3;
-  }
-  .repo-index-note-title-line { display: block; }
-  .repo-index-note-title-total { white-space: nowrap; }
-  .repo-index-note .repo-pending-copy {
-    width: 100%;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    justify-self: start;
-    gap: 14px 18px;
-    text-align: left;
-  }
-  .repo-index-note .repo-pending-copy > span { grid-column: 1 / -1; font-size: 10px; }
-  .repo-index-note .repo-pending-copy p { padding: 0; gap: 6px; }
-  .repo-index-note .repo-pending-copy p::before { content: none; }
-  .repo-index-note .repo-pending-copy strong { font-size: 15px; }
-  .repo-index-note .repo-pending-copy strong::after {
-    display: inline-block;
-    width: 5px;
-    height: 5px;
-    margin: 0 0 3px 8px;
-    background: var(--pink);
-    content: "";
-    transform: rotate(12deg);
   }
 
   .collection-collage {

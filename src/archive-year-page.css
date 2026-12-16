@@ -62,12 +62,13 @@
 }
 
 .archive-year-hero {
+  --archive-hero-gap: clamp(18px, 2vw, 32px);
   position: relative;
   display: grid;
   width: min(1540px, 100%);
   margin: 6px auto 0;
   grid-template-columns: minmax(320px, 0.88fr) auto minmax(360px, 1.1fr);
-  column-gap: clamp(18px, 2vw, 32px);
+  column-gap: var(--archive-hero-gap);
   align-items: stretch;
 }
 
@@ -509,23 +510,29 @@
   .archive-year-back { margin-top: 35px; margin-bottom: -87px; }
 
   .archive-year-hero {
+    --archive-hero-height: clamp(342px, calc(100vh - 420px), 420px);
+    --archive-masthead-min: 320px;
+    --archive-summary-min: 360px;
+    --archive-preview-width: calc(var(--archive-hero-height) * var(--archive-media-ratio, 0.666667));
+    --archive-preview-available: calc(100% - var(--archive-masthead-min) - var(--archive-summary-min) - 2 * var(--archive-hero-gap));
     width: min(1540px, 100%);
-    height: 340px;
-    height: clamp(342px, calc(100vh - 420px), 420px);
-    height: clamp(342px, calc(100svh - 420px), 420px);
+    height: var(--archive-hero-height);
     min-height: 0;
     max-height: none;
     margin-top: 6px;
+    /* Reserve the poster width explicitly so the text columns keep their space. */
+    grid-template-columns: minmax(var(--archive-masthead-min), 0.88fr)
+      min(var(--archive-preview-width), var(--archive-preview-available))
+      minmax(var(--archive-summary-min), 1.1fr);
     align-self: center;
   }
 
-  .archive-year-masthead,
-  .archive-year-preview {
-    height: 100%;
-    min-height: 0;
+  @supports (height: 100svh) {
+    .archive-year-hero { --archive-hero-height: clamp(342px, calc(100svh - 420px), 420px); }
   }
 
-  .archive-year-preview { width: auto; }
+  .archive-year-masthead { height: 100%; min-height: 0; }
+  .archive-year-preview { width: 100%; height: auto; }
 
   .archive-year-masthead { padding-top: 12px; }
 

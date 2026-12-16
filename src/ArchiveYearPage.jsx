@@ -161,10 +161,7 @@ export function ArchiveYearPage({ year, eventId, onOpenCalendar }) {
   const preview = hasArchiveEvents && (
     <figure
       className="archive-year-preview"
-      style={{
-        "--archive-media-ratio": selectedEvent.width / selectedEvent.height,
-        "--archive-event-focus": selectedEvent.focus,
-      }}
+      style={{ "--archive-event-focus": selectedEvent.previewFocus ?? selectedEvent.focus }}
     >
       <div className="archive-year-preview-frame">
         <img
@@ -230,7 +227,13 @@ export function ArchiveYearPage({ year, eventId, onOpenCalendar }) {
 
         <div className="archive-year-search"><ArchiveSearch /></div>
 
-        <section className="archive-year-hero" aria-labelledby="archive-year-title">
+        <section
+          className="archive-year-hero"
+          aria-labelledby="archive-year-title"
+          style={hasArchiveEvents ? {
+            "--archive-media-ratio": selectedEvent.width > selectedEvent.height ? 3 / 4 : selectedEvent.width / selectedEvent.height,
+          } : undefined}
+        >
           <header className="archive-year-masthead">
             <h1 id="archive-year-title">
               <span className="archive-year-cn-title" aria-label={t("年度胶卷")}>
