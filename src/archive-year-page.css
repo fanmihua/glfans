@@ -401,6 +401,7 @@
   background: url("/assets/repo-handdrawn-underline-pink.webp") center / 100% 100% no-repeat;
 }
 
+.archive-year-summary .archive-year-description p + p { margin-top: 6px; }
 .archive-year-summary p { display: block; max-width: 44ch; margin: 0; overflow: visible; color: rgba(9, 9, 9, 0.68); font-size: 12px; line-height: 1.62; }
 .archive-year-summary .archive-year-cast > p {
   display: block;
@@ -504,7 +505,7 @@
     min-height: max(760px, 100svh);
     padding-top: clamp(60px, 7.7vh, 68px);
     padding-top: clamp(60px, 7.7svh, 68px);
-    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    grid-template-rows: auto minmax(min-content, 1fr) auto auto;
   }
 
   .archive-year-back { margin-top: 35px; margin-bottom: -87px; }
@@ -516,8 +517,8 @@
     --archive-preview-width: calc(var(--archive-hero-height) * var(--archive-media-ratio, 0.666667));
     --archive-preview-available: calc(100% - var(--archive-masthead-min) - var(--archive-summary-min) - 2 * var(--archive-hero-gap));
     width: min(1540px, 100%);
-    height: var(--archive-hero-height);
-    min-height: 0;
+    height: auto;
+    min-height: var(--archive-hero-height);
     max-height: none;
     margin-top: 6px;
     /* Reserve the poster width explicitly so the text columns keep their space. */
@@ -649,7 +650,7 @@
     margin: clamp(9px, 1.35svh, 12px) 0 clamp(10px, 1.45svh, 13px);
   }
 
-  .archive-year-summary > p {
+  .archive-year-description > p {
     max-width: 46ch;
     font-size: clamp(12px, 1.6vh, 14px);
     font-size: clamp(12px, 1.6svh, 14px);
@@ -698,7 +699,7 @@
     padding: 30px 24px 34px;
     grid-column: 1 / -1;
     grid-template-columns: minmax(240px, 0.9fr) minmax(0, 1.1fr);
-    grid-template-rows: repeat(5, auto);
+    grid-template-rows: repeat(6, auto);
     column-gap: clamp(28px, 5vw, 56px);
     row-gap: 0;
     align-items: start;
@@ -711,16 +712,17 @@
   .archive-year-summary time { grid-row: 1; }
   .archive-year-summary h2 { margin-top: 9px; grid-row: 2; }
   .archive-year-original-title { grid-row: 3; align-self: start; }
-  .archive-year-facts { margin-top: 11px; grid-row: 4; }
-  .archive-year-cast { grid-row: 5; }
+  .archive-rating { grid-column: 1; grid-row: 4; }
+  .archive-year-facts { margin-top: 11px; grid-row: 5; }
+  .archive-year-cast { grid-row: 6; }
   .archive-year-summary-brush { display: none; }
-  .archive-year-summary > p {
+  .archive-year-description {
     max-width: 48ch;
     grid-column: 2;
-    grid-row: 1 / 6;
+    grid-row: 1 / 7;
     align-self: center;
-    font-size: 13px;
   }
+  .archive-year-description > p { font-size: 13px; }
   .archive-year-summary .archive-year-cast > p { grid-column: auto; }
   .archive-year-summary > img { display: none; }
 }
@@ -751,7 +753,7 @@
   .archive-year-facts div { max-width: 100%; white-space: normal; }
   .archive-year-facts dd { overflow: visible; }
   .archive-year-summary-brush { display: block; }
-  .archive-year-summary > p { grid-column: auto; grid-row: auto; align-self: flex-start; }
+  .archive-year-description { grid-column: auto; grid-row: auto; align-self: flex-start; }
   .archive-year-summary > img { display: block; }
   .archive-year-empty { min-height: 340px; padding: 28px 22px; }
   .archive-event-browser { margin-top: 4px; padding-top: 22px; }

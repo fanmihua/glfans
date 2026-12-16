@@ -12,7 +12,7 @@
 
 每条 MySQL 连接都会先执行 `SET time_zone = '+00:00'`，健康检查也会断言 session 时区为 UTC；这样数据库端 `NOW(3)` / `CURRENT_TIMESTAMP` 与 Node 传入的 Date 不会受服务器系统时区影响。
 
-进程启动和每六小时会删除过期会话、旧登录记录、旧限流桶，以及没有会话也没有任何互动的空访客身份。已产生评论、原话、点赞或浏览的身份不会被清理。优雅退出支持 `SIGINT`/`SIGTERM`。
+进程启动和每六小时会删除过期会话、旧登录记录、旧限流桶，以及没有会话也没有任何互动的空访客身份。已产生评论、原话、点赞、评分或浏览的身份不会被清理。优雅退出支持 `SIGINT`/`SIGTERM`。
 
 ## 统一响应与会话
 
@@ -34,6 +34,9 @@
 | `GET/HEAD` | `/api/calendar.ics?lang=zh&series=23-5,gap` | 公开日历订阅，无会话要求；`lang` 支持 `zh/en/th`，不传 `series` 订阅全部 |
 | `POST` | `/api/session` | 创建/续期访客或管理员会话，返回会话绑定的 CSRF token |
 | `GET` | `/api/session` | 读取当前身份，不返回 CSRF token |
+| `GET` | `/api/archive/:seriesId/rating` | 无需登录。返回开放时间与资格，已开放时附人数、均分、分布及当前匿名身份的星级 |
+| `PUT` | `/api/archive/:seriesId/rating` | 请求体为 `{"stars":4}`，选 1 到 5 的整数。对同一剧集和身份重复提交会改分 |
+| `DELETE` | `/api/archive/:seriesId/rating` | 撤销自己的评分，可重复调用 |
 | `GET` | `/api/community/stats` | 按 `page:tide-words` / `quote:q-*` 返回评论、心动、访客、浏览统计 |
 | `GET` | `/api/community/quotes` | 公开原话列表 |
 | `GET` | `/api/community/reactions` | 当前身份点过心动的 target key 列表 |
@@ -80,3 +83,11 @@
 ## 测试
 
 `npm run test:server` 覆盖密码散列、Secure cookie、会话与 CSRF、Origin 拒绝、社区写入、统计 contract、管理员登录和隐藏/恢复路径。真实 MySQL 上线前还应在空的 `glfans` 数据库连续运行两次 `npm run db:init`，再做一次导入、前台写入与后台恢复/删除的冒烟测试。
+
+## 考古档案匿名评分
+
+部署新 API 前执行 `npm run db:migrate` 应用 `003_archive_ratings.sql`。静态版本须包含与 `subscription.json` 同目录的 `rating-windows.json`。两份文件均由 `npm run build` 生成。接口每次请求读取当前版本的首播时间。只有日期时按泰国时间次日零点开放。待核、缺少首集和日期冲突时关闭评分。未知剧集返回 404，提前写入返回 409，配置缺失或格式错误返回 503。
+
+查询不新建会话。写入复用匿名会话、来源检查和 CSRF 校验，按匿名化 IP 每 10 分钟最多写入 120 次。匿名身份以 Cookie 为准，清除 Cookie 或换设备后无法找回原票，也可能重新投票。响应不返回其他人的身份。人数不足 5 时 `average` 和 `distribution` 均为 `null`，达到门槛后返回满分 10 的一位小数均分和按 1 至 5 星排序的票数数组。撤销后重新计算门槛。
+
+测试用例只在显式指定 `GLFANS_TEST_DB_PORT` 时创建独立的本机测试库。运行 `node --test server/tests/archive-ratings.test.mjs tests/archive-ratings.test.mjs` 可验证数据库与首播规则。

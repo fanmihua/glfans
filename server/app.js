@@ -1,3 +1,4 @@
+import { ratingWindow } from "./archive-ratings.js";
 import express from "express";
 import { randomUUID } from "node:crypto";
 import { AppError } from "./errors.js";
@@ -203,6 +204,32 @@ export function createApp({ store, config }) {
     const session = await loadSession(req);
     responseData(res, { authenticated: Boolean(session), user: publicIdentity(session) });
   });
+
+  const ratingPath = "/api/archive/:seriesId/rating";
+  app.get(ratingPath, async (req, res) => {
+    const { seriesId } = req.params;
+    const window = await ratingWindow(seriesId, config.calendarSubscriptionPath);
+    if (!window.eligible) return responseData(res, window);
+    const session = await loadSession(req);
+    const rating = await store.readRating(seriesId, session?.identity_id ?? null);
+    responseData(res, { ...window, ...rating });
+  });
+
+  async function updateRating(req, res) {
+    const session = await guardWrite(req);
+    const { seriesId } = req.params;
+    const stars = req.method === "DELETE" ? null : objectBody(req).stars;
+    if (req.method === "PUT" && (!Number.isInteger(stars) || stars < 1 || stars > 5)) {
+      throw new AppError(400, "stars_invalid", "请选择 1 到 5 颗星。");
+    }
+    await guardIpRate(req, "archive-rating", 120, 10 * 60);
+    const window = await ratingWindow(seriesId, config.calendarSubscriptionPath);
+    if (!window.eligible) throw new AppError(409, "rating_closed", "开播后可评分。");
+    const rating = await store.setRating(seriesId, session.identity_id, stars);
+    responseData(res, { ...window, ...rating });
+  }
+  app.put(ratingPath, updateRating);
+  app.delete(ratingPath, updateRating);
 
   app.get("/api/community/stats", async (_req, res) => {
     responseData(res, numericStats(await store.getStats()));

@@ -1,3 +1,4 @@
+import { summarizeRatings } from "./archive-ratings.js";
 import mysql from "mysql2/promise";
 import { randomBytes, randomUUID } from "node:crypto";
 import { AppError } from "./errors.js";
@@ -91,8 +92,31 @@ export class MysqlCommunityStore {
        WHERE i.kind = 'visitor'
          AND i.created_at < NOW(3) - INTERVAL 30 DAY
          AND s.identity_id IS NULL AND c.identity_id IS NULL AND q.submitted_by IS NULL
-         AND r.identity_id IS NULL AND cr.identity_id IS NULL AND v.identity_id IS NULL`,
+         AND r.identity_id IS NULL AND cr.identity_id IS NULL AND v.identity_id IS NULL
+         AND NOT EXISTS (SELECT 1 FROM archive_ratings ar WHERE ar.identity_id = i.id)`,
     );
+  }
+
+  async readRating(seriesId, identityId, executor = this.pool) {
+    const [rows] = await executor.execute(
+      `SELECT stars, COUNT(*) AS votes, MAX(identity_id = ?) AS mine
+       FROM archive_ratings WHERE series_id = ? GROUP BY stars`, [identityId, seriesId],
+    );
+    return summarizeRatings(rows);
+  }
+
+  async setRating(seriesId, identityId, stars) {
+    return inTransaction(this.pool, async (connection) => {
+      if (stars === null) {
+        await connection.execute("DELETE FROM archive_ratings WHERE series_id = ? AND identity_id = ?", [seriesId, identityId]);
+      } else {
+        await connection.execute(
+          `INSERT INTO archive_ratings (series_id, identity_id, stars) VALUES (?, ?, ?)
+           ON DUPLICATE KEY UPDATE stars = ?`, [seriesId, identityId, stars, stars],
+        );
+      }
+      return this.readRating(seriesId, identityId, connection);
+    });
   }
 
   async consumeRateLimit(action, keyHash, limit, windowSeconds) {

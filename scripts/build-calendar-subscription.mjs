@@ -84,6 +84,23 @@ export function buildCalendarSubscriptionData({ history, current, archives = arc
   return { version: 1, generatedAt, series, events };
 }
 
+// Rating eligibility is limited to the archive. Subscription-only shows and
+// later episodes are not evidence of a verified first airing.
+export function buildRatingWindows({ events }, archives = archiveDramas) {
+  const first = new Map(events.filter(e => e.id === e.seriesId + ':ep:1' || e.id === e.seriesId + ':part:1')
+    .map(e => [e.seriesId, e]));
+  const openings = Object.fromEntries(archives.map(({ id, startDate, factReview }) => {
+    const event = first.get(id);
+    if (!validDate(startDate) || !event || event.date !== startDate || factReview?.fields?.includes('startDate')) {
+      return [id, null];
+    }
+    // Date only: wait for the entire broadcast day in Bangkok (UTC+7).
+    const opensAt = event.airsAt || new Date(Date.parse(startDate + 'T00:00:00+07:00') + 86400000).toISOString();
+    return [id, opensAt];
+  }));
+  return { version: 1, openings };
+}
+
 export async function writeCalendarSubscription(outputDirectory = path.join(root, 'dist/client')) {
   const read = async file => JSON.parse(await readFile(path.join(root, 'src/data', file), 'utf8'));
   const [history, current] = await Promise.all([read('archive-history.json'), read('archive-schedule.json')]);
@@ -91,6 +108,7 @@ export async function writeCalendarSubscription(outputDirectory = path.join(root
   const destination = path.join(outputDirectory, 'calendar', 'subscription.json');
   await mkdir(path.dirname(destination), { recursive: true });
   await writeFile(destination, `${JSON.stringify(data)}\n`);
+  await writeFile(path.join(path.dirname(destination), 'rating-windows.json'), JSON.stringify(buildRatingWindows(data)) + '\n');
   return { data, destination };
 }
 

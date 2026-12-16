@@ -1,0 +1,53 @@
+.archive-rating {
+  --star-muted: #cccac9;
+  width: 100%;
+  margin-top: 7px;
+  color: #615d60;
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.archive-rating button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.archive-rating button:focus-visible { outline: 2px solid #181717; outline-offset: 1px; }
+.rating-line, .rating-mine { display: flex; align-items: center; gap: 0 9px; flex-wrap: wrap; min-height: 28px; }
+.rating-line strong { color: #111; font: 850 24px/1 var(--display); letter-spacing: -.04em; }
+.rating-line b, .rating-mine > span:first-child { color: #181616; font-weight: 720; }
+.rating-stars, .rating-options { display: inline-flex; color: var(--star-muted); }
+.rating-stars { font-size: 15px; gap: 2px; }
+.rating-stars > span { position: relative; }
+.rating-stars > span > span { position: absolute; inset: 0; color: var(--pink); overflow: hidden; }
+.rating-stars svg { display: block; width: 1em; height: 1em; max-width: none; }
+.rating-breakdown { gap: 4px; min-height: 30px; }
+.rating-breakdown[aria-expanded="true"] svg { transform: rotate(180deg); }
+.rating-options button { width: 27px; height: 34px; font-size: 21px; }
+.rating-options .is-lit { color: var(--pink); }
+.rating-result { display: inline-flex; gap: 8px; align-items: center; }
+.rating-feedback { color: #9c225a; font-weight: 680; }
+.rating-feedback:empty { display: none; }
+.archive-rating .rating-link { text-decoration: underline; text-underline-offset: 3px; min-height: 32px; }
+.rating-bars { max-width: 280px; margin: 5px 0; }
+.rating-bars > div { display: grid; grid-template-columns: 46px 1fr 40px; align-items: center; line-height: 1.65; }
+.rating-bars > div > span:nth-child(2) { background: #e6e3e3; height: 6px; }
+.rating-bars i { display: block; height: 100%; background: var(--pink); }
+.rating-bars > div > span:last-child { text-align: right; }
+.rating-error { color: #a30d43; }
+.archive-rating + .archive-year-facts { margin-top: 5px; }
+@media (max-width: 1100px), (pointer: coarse) {
+  .rating-options button { width: clamp(32px, 9vw, 44px); height: 44px; font-size: 24px; }
+  .rating-mine { column-gap: 6px; }
+  .rating-result { gap: 4px; }
+  .archive-year-summary .cp-related-links { width: 100%; }
+  .archive-year-summary .cp-related-links a { white-space: nowrap; }
+  .archive-rating .rating-link, .rating-breakdown { min-height: 44px; min-width: 44px; }
+}

@@ -10,6 +10,8 @@ import { archiveYearList } from "./data/archive-dramas.js";
 import { useArchiveSelection } from "./features/archive/useArchiveSelection.js";
 import { formatArchivePremiere, formatArchiveRange } from "./features/archive/archive-format.js";
 import "./archive-year-page.css";
+import { ArchiveRating } from "./features/archive/ArchiveRating.jsx";
+import { isCommunityApiEnabled } from "./lib/api-client.js";
 import { ArchiveSearch } from "./features/archive/ArchiveSearch.jsx";
 import { CpRelatedLinks } from './features/cp/CpRelatedLinks.jsx';
 
@@ -109,10 +111,12 @@ export function ArchiveYearPage({ year, eventId, onOpenCalendar }) {
     let settleTimer;
     let hasScrolled = false;
     const selectCenteredCard = () => {
-      if (!hasScrolled) return;
+      // CSS snapping on resize or a direct link must not switch the show being rated.
+      if (!hasScrolled || !horizontalIntentRef.current) return;
       if (filmDragRef.current.active && !filmDragRef.current.nativeTouch) return;
       clearTimeout(settleTimer);
       hasScrolled = false;
+      horizontalIntentRef.current = false;
       const center = track.getBoundingClientRect().left + track.clientWidth / 2;
       const cards = [...track.querySelectorAll('.archive-event-card')];
       const card = cards.reduce((nearest, candidate) => {
@@ -188,6 +192,7 @@ export function ArchiveYearPage({ year, eventId, onOpenCalendar }) {
       <time dateTime={selectedEvent.startDate || undefined}>{t(formatArchiveRange(selectedEvent))}</time>
       <h2>{seriesName(selectedEvent, getLocale())}</h2>
       <small className="archive-year-original-title">{t(selectedEvent.titleEn)}</small>
+      {isCommunityApiEnabled && <ArchiveRating key={selectedEvent.id} seriesId={selectedEvent.id} />}
       <dl className="archive-year-facts">
         <div><dt>{t("播出")}</dt><dd>{selectedEvent.weekday && <>{t(selectedEvent.weekday)} · </>}{t(selectedEvent.status)}</dd></div>
         <div><dt>{t(selectedEvent.episodeUnit === 'part' ? '分段数' : '集数')}</dt><dd>{t(selectedEvent.factReview?.fields.includes('episodes') ? '待核实' : selectedEvent.episodeUnit === 'part' ? `${selectedEvent.parts} 个分段` : selectedEvent.episodes ? `${selectedEvent.episodes} 集` : "待公布")}</dd></div>
@@ -198,8 +203,10 @@ export function ArchiveYearPage({ year, eventId, onOpenCalendar }) {
         <p translate="no">{selectedEvent.cast?.join(" / ") || t("演员资料整理中")}</p>
       </div>
       <span className="archive-year-summary-brush" aria-hidden="true" />
-      <p>{t(selectedEvent.summary)}</p>
-      {selectedEvent.airingNote && <p>{t(selectedEvent.airingNote)}</p>}
+      <div className="archive-year-description">
+        <p>{t(selectedEvent.summary)}</p>
+        {selectedEvent.airingNote && <p>{t(selectedEvent.airingNote)}</p>}
+      </div>
       <CpRelatedLinks seriesId={selectedEvent.id} />
       {selectedEvent.releaseWindowSource && <a className="archive-series-calendar" href={selectedEvent.releaseWindowSource} target="_blank" rel="noreferrer">{t('查看档期来源')}<ArrowRight size={16} /></a>}
       {selectedEvent.startDate && <button className="archive-series-calendar" type="button" aria-haspopup="dialog" onClick={event => onOpenCalendar(event, { ids: [selectedEvent.id], label: seriesName(selectedEvent, getLocale()) })}><CalendarBlank size={18} />{t('查看播出日历')}<ArrowRight size={16} /></button>}
