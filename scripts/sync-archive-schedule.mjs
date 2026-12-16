@@ -1,6 +1,6 @@
 import { readFile, writeFile, rename, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { readPayloadList, assembleSchedule } from './lib/archive-schedule.mjs';
+import { readPayloadList, detailCountry, assembleSchedule } from './lib/archive-schedule.mjs';
 import { scheduleStats } from '../src/features/archive/calendar-model.js';
 import { episodeSources, mergeEpisodeSchedules } from './lib/archive-episode-sources.mjs';
 import { applyOfficialScheduleOverrides, officialUpcomingForAssembly } from './lib/archive-schedule-overrides.mjs';
@@ -17,7 +17,12 @@ async function fetchPage(url) {
 try {
   const pages = await Promise.all(urls.map(fetchPage));
   const weeks = pages.slice(0, 2).map((html, index) => ({ url: urls[index], days: readPayloadList(html, 'seriesByDay') }));
-  const upcoming = readPayloadList(pages[2], 'series').filter((item) => item.country === 'Thailand');
+  const upcoming = [];
+  for (const item of readPayloadList(pages[2], 'series')) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) throw new Error('Unexpected upcoming series slug.');
+    const country = item.country || detailCountry(await fetchPage('https://glspotlight.com/series/' + item.slug), item);
+    if (country === 'Thailand') upcoming.push(item);
+  }
   if (!upcoming.length) throw new Error('Upcoming catalogue is empty; existing data kept.');
   let previous = null;
   try { previous = JSON.parse(await readFile(target, 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }

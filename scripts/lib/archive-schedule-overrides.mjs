@@ -2,7 +2,11 @@ import { dateInZone } from './archive-schedule.mjs';
 
 export function officialUpcomingForAssembly(upcoming, overrides) {
   const premieres = new Set(overrides.events.filter(event => event.kind === 'premiere').map(event => event.seriesId));
-  return upcoming.map(item => premieres.has(item.slug) ? { ...item, startDate: null } : item);
+  return upcoming.map(item => {
+    const held = overrides.unconfirmedPremieres?.some(review =>
+      review.seriesId === item.slug && review.date === item.startDate?.slice(0, 10));
+    return held || premieres.has(item.slug) ? { ...item, startDate: null } : item;
+  });
 }
 
 // Explicit official records win over rolling aggregator listings. Only the

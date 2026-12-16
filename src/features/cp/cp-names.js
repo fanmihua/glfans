@@ -47,6 +47,10 @@ Object.assign(cpNameRecords, {
 // Pair labels must have their own evidence; cast order does not define a ship name.
 Object.assign(cpNameRecords, {
   kapookciize: { label: 'KapookCiize', source: 'https://www.gmm-tv.com/contents/VLbpx/' },
+  zaraarhoung: { label: 'Zara · Arhoung', source: 'https://x.com/LuckyOneTH/status/2125889032295215359' },
+  paifay: { label: 'Pai · FayFay', source: 'https://www.youtube.com/watch?v=_Jburdn-pWk' },
+  meenalin: { label: 'Meena · Lin', source: 'https://www.youtube.com/watch?v=ALE3mVSTFbY' },
+  nychachacha: { label: 'Nycha · Chacha', source: 'https://www.mintmagth.com/story/love-on-hire-nycha-chacha' },
   faygene: { label: 'FayGene', source: directorySource },
   giftaomsin: { label: 'GiftAomsin', aliases: ['AomsinGift'], source: directorySource },
   linnpraew: { label: 'LinnPraew', aliases: ['PraewLinn'], source: directorySource },

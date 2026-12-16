@@ -8,6 +8,14 @@ const index = JSON.parse(readFileSync(new URL('../src/features/cp/generated/inde
 
 test('archive and calendar links put each work’s lead pairing before supporting pairings', () => {
   const expected = {
+    'b-friend': ['paifay'],
+    us: ['emibonnie', 'viewmim'],
+    'i-wanna-be-suptar': ['lillybelle', 'faygene'],
+    'love-trap': ['lookmheesonya', 'faygene'],
+    oxytoxin: ['tonkhawwaifha', 'yoghurtpang'],
+    'love-on-hire': ['ginjay', 'nychachacha'],
+    petrichor: ['engfacharlotte', 'meenalin'],
+    'lucky-one': ['zaraarhoung'],
     'khom-khlang': ['bintpuinoon', 'andalookkaew'],
     moonshadow: ['emibonnie', 'namtanfilm'],
     'chasing-love': ['nilenamwan', 'faygene', 'giftaomsin'],

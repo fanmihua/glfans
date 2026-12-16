@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cp:lookmheesonya:news",
+    "outcome": "verified",
+    "sources": [
+      "https://x.com/hometown_TH/status/2120799793379528735"
+    ],
+    "note": "核实 11 月 12 日第四部共同剧集 Love Trap 定妆，加入本地待定作品；未公布首播日。"
+  },
+  {
+    "id": "cp:mimiegarn:news",
+    "outcome": "verified",
+    "sources": [
+      "https://x.com/Third_Northstar/status/2122221507619569742",
+      "https://x.com/NS_Artists/status/2121523800894218599"
+    ],
+    "note": "核实 11 月 21 日 Third Person Final Episode 影院活动，加入本地活动；电视排期另用完整官方排期图。"
+  },
+  {
+    "id": "cp:namtanfilm:news",
+    "outcome": "verified",
+    "sources": [
+      "https://event.thaiticketmajor.com/concert/namtan-film-glamorous-fancon.html"
+    ],
+    "note": "核实官方票务详情中的双人姓名、演出日期和场次；把旧通用新闻页换为活动直达页。保留 announcement，不仅因日期已过就改为 recap。"
+  },
+  {
+    "id": "cp:milklove:news",
+    "outcome": "verified",
+    "sources": [
+      "https://event.thaiticketmajor.com/concert/milk-love-whimsical-house-fancon.html"
+    ],
+    "note": "核实官方票务详情中的双人姓名、演出日期和场次；把旧通用新闻页换为活动直达页。保留 announcement，不仅因日期已过就改为 recap。"
+  },
+  {
+    "id": "cp:janjingjing:news",
+    "outcome": "verified",
+    "sources": [
+      "https://event.thaiticketmajor.com/concert/jan-jingjing-bewitch-you-fancon.html"
+    ],
+    "note": "核实官方票务详情中的双人姓名、演出日期和场次；把旧通用新闻页换为活动直达页。保留 announcement，不仅因日期已过就改为 recap。"
+  },
+  {
+    "id": "cp:applemim:news",
+    "outcome": "unchanged",
+    "sources": [
+      "https://x.com/mimudotp/status/2118399414146666581"
+    ],
+    "note": "本次重点复核 Sweet Bond：2027 年计划不变，未确认具体日期；不声称全部历史作品或个人资料重查。"
+  },
+  {
+    "id": "cp:ginjay:news",
+    "outcome": "unchanged",
+    "sources": [
+      "https://x.com/LoveOnHire"
+    ],
+    "note": "本次复核在播共同作品分手代理，剧方主页维持每周四泰国时间 20:00；未据此扩写其他未定作品。"
+  },
+  {
+    "id": "cp:pimjipineare:news",
+    "outcome": "unchanged",
+    "sources": [
+      "https://x.com/wabisabiTH/status/2102725466373464369"
+    ],
+    "note": "本次复核共同作品 Built in Love，官方时段每周三泰国时间 20:30；未找到需要改写的其他已证实动态。"
+  }
+]

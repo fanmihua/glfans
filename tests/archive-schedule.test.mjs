@@ -1,10 +1,26 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readPayloadList, assembleSchedule } from '../scripts/lib/archive-schedule.mjs';
+import { readPayloadList, detailCountry, assembleSchedule } from '../scripts/lib/archive-schedule.mjs';
 import { calendarDate, eventDate, eventStatus, scheduleStats, monthDates, moveDate } from '../src/features/archive/calendar-model.js';
 import { applyOfficialScheduleOverrides, officialUpcomingForAssembly } from '../scripts/lib/archive-schedule-overrides.mjs';
 
 const checkedAt = '2026-09-04T12:00:00Z';
+test('a screening date does not become a streaming premiere in the upcoming catalogue', () => {
+  const series = { slug: 'example', startDate: '2026-12-27' };
+  const overrides = { events: [], unconfirmedPremieres: [{ seriesId: 'example', date: '2026-12-27' }] };
+  const [screening, later] = officialUpcomingForAssembly([series, { ...series, startDate: '2027-01-01' }], overrides);
+  assert.equal(screening.startDate, null);
+  assert.equal(later.startDate, '2027-01-01');
+});
+test('country from a detail page requires the matching series ID and slug', () => {
+  const expected = { id: 'abc', slug: 'example' };
+  const payload = '0:' + JSON.stringify([{ initialSeries: { ...expected, country: 'Thailand' } }]);
+  const html = '<script>self.__next_f.push(' + JSON.stringify([1, payload]) + ')</script>';
+  assert.equal(detailCountry(html, expected), 'Thailand');
+  assert.throws(() => detailCountry(html, { ...expected, id: 'other' }));
+  assert.throws(() => detailCountry(html, { ...expected, slug: 'other' }));
+  assert.throws(() => detailCountry('', expected));
+});
 const series = { slug: 'example-series', name: 'Example', country: 'Thailand', network: 'TV', platforms: [{ name: 'Stream' }] };
 const fixture = () => [{ url: 'https://glspotlight.com/airing', days: Array.from({ length: 7 }, (_, index) => ({ dateKey: moveDate('2026-08-31', index), entries: index === 4 ? [{ airsAt: '2026-09-04T13:30:00Z', episodeNumber: 1, series }] : [] })) }];
 const upcoming = [{ ...series, startDate: '2026-09-04T00:00:00Z' }];

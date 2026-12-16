@@ -369,5 +369,87 @@
         "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7715674877184789812"
       }
     ]
+  },
+  {
+    "seriesId": "b-friend",
+    "sourceProvider": "WeTV",
+    "sourceUrl": "https://wetv.vip/th/play/1o1z21xk3ehu6j5",
+    "checkedAt": "2026-12-14T02:40:00.000Z",
+    "network": "WeTV",
+    "sourceTimeZone": "Asia/Bangkok",
+    "episodes": [
+      {
+        "episode": 1,
+        "date": "2025-06-01",
+        "airsAt": "2025-05-31T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/b4101vv5q20"
+      },
+      {
+        "episode": 2,
+        "date": "2025-06-08",
+        "airsAt": "2025-06-07T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/d4101160nz5"
+      },
+      {
+        "episode": 3,
+        "date": "2025-06-15",
+        "airsAt": "2025-06-14T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/f4101ianyz4"
+      },
+      {
+        "episode": 4,
+        "date": "2025-06-22",
+        "airsAt": "2025-06-21T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/z4101ygjutf"
+      },
+      {
+        "episode": 5,
+        "date": "2025-06-29",
+        "airsAt": "2025-06-28T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/f4101qopkfc"
+      },
+      {
+        "episode": 6,
+        "date": "2025-07-06",
+        "airsAt": "2025-07-05T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/e4101i3ggwz"
+      },
+      {
+        "episode": 7,
+        "date": "2025-07-13",
+        "airsAt": "2025-07-12T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/f4101mnlwam"
+      },
+      {
+        "episode": 8,
+        "date": "2025-07-20",
+        "airsAt": "2025-07-19T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/v4101ooq2yz"
+      },
+      {
+        "episode": 9,
+        "date": "2025-07-27",
+        "airsAt": "2025-07-26T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/d4101xs5kyo"
+      },
+      {
+        "episode": 10,
+        "date": "2025-08-03",
+        "airsAt": "2025-08-02T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/r410196xtfz"
+      },
+      {
+        "episode": 11,
+        "date": "2025-08-10",
+        "airsAt": "2025-08-09T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/l41018wr8ba"
+      },
+      {
+        "episode": 12,
+        "date": "2025-08-17",
+        "airsAt": "2025-08-16T17:00:00.000Z",
+        "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/b4101o60mw2"
+      }
+    ]
   }
 ]

@@ -12,9 +12,22 @@ const fourElements = {
 const moonshadowSource = 'https://www.thaiticketmajor.com/performance/moonshadow-the-afterglow-fan-party-and-moonshadow-the-afterglow-after-party.html';
 
 export const cpEventUpdates = {
-  namtanfilm: [{ title: 'NAMTAN FILM GLAMOROUS FANCON', kind: 'announcement', date: '2026.11.13–14', source: 'https://www.gmm-tv.com/news/', publisher: 'GMMTV', checkedAt: '2026-09-21' }],
-  milklove: [{ title: 'MILK LOVE WHIMSICAL HOUSE FANCON', kind: 'announcement', date: '2026.11.15', source: 'https://www.gmm-tv.com/news/', publisher: 'GMMTV', checkedAt: '2026-09-21' }],
-  janjingjing: [{ title: 'JAN JINGJING BEWITCH YOU FANCON', kind: 'announcement', date: '2026.11.21–22', source: 'https://www.gmm-tv.com/news/', publisher: 'GMMTV', checkedAt: '2026-09-21' }],
+  ginjay: [{
+    title: 'Love on Hire Final EP',
+    kind: 'announcement',
+    date: '2026.12.17',
+    source: 'https://event.thaiticketmajor.com/search/',
+    publisher: 'North Star Entertainment · ThaiTicketMajor',
+    checkedAt: '2026-12-07',
+  }],
+  mimiegarn: [{
+    title: 'Third Person Final Episode', kind: 'announcement', date: '2026.11.21',
+    source: 'https://x.com/Third_Northstar/status/2122221507619569742',
+    publisher: 'North Star Entertainment', checkedAt: '2026-11-16',
+  }],
+  namtanfilm: [{ title: 'NAMTAN FILM GLAMOROUS FANCON', kind: 'announcement', date: '2026.11.13–14', source: 'https://event.thaiticketmajor.com/concert/namtan-film-glamorous-fancon.html', publisher: 'GMMTV · ThaiTicketMajor', checkedAt: '2026-11-16' }],
+  milklove: [{ title: 'MILK LOVE WHIMSICAL HOUSE FANCON', kind: 'announcement', date: '2026.11.15', source: 'https://event.thaiticketmajor.com/concert/milk-love-whimsical-house-fancon.html', publisher: 'GMMTV · ThaiTicketMajor', checkedAt: '2026-11-16' }],
+  janjingjing: [{ title: 'JAN JINGJING BEWITCH YOU FANCON', kind: 'announcement', date: '2026.11.21–22', source: 'https://event.thaiticketmajor.com/concert/jan-jingjing-bewitch-you-fancon.html', publisher: 'GMMTV · ThaiTicketMajor', checkedAt: '2026-11-16' }],
   lingorm: [{
     title: 'LINGORM THE WORLD BETWEEN US CONCERT', kind: 'announcement', date: '2026.10.17–18',
     source: 'https://www.thaiticketmajor.com/concert/lingorm-the-world-between-us-concert.html',

@@ -381,6 +381,7 @@ export const archiveDramas = [
     "year": "2024",
     "title": "铁锈味的雨滴",
     "titleEn": "Petrichor",
+    "aliases": ["铁锈味雨滴"],
     "startDate": "2024-11-23",
     "endDate": "2025-02-01",
     "weekday": "周六",
@@ -544,6 +545,29 @@ export const archiveDramas = [
     "height": 1200,
     "focus": "50% 32%",
     "sourceUrl": "https://glspotlight.com/series/denied-love"
+  },
+  {
+    "id": "b-friend",
+    "year": "2025",
+    "title": "忘情之谊",
+    "titleEn": "B.Friend Series",
+    "aliases": ["เจตนา (ไม่) ลืม", "B.Friend Series (Uncut Ver.)"],
+    "startDate": "2025-06-01",
+    "endDate": "2025-08-17",
+    "weekday": "周日",
+    "episodes": 12,
+    "status": "已完结",
+    "company": "",
+    "platforms": ["WeTV"],
+    "summary": "父母去世后，Lalin 接手家族生意，在度假村遇见了 Dawhan。",
+    "airingNote": "收录 WeTV 未删减版。平台标注泰国时间周六 24:00，对应北京时间周日 01:00。",
+    "image": "assets/archive/posters/b-friend.webp",
+    "width": 954,
+    "height": 540,
+    "previewFocus": "30% 50%",
+    "focus": "50% 45%",
+    "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5",
+    "imageSourceUrl": "https://vcover-hz-pic.wetvinfo.com/vcover_hz_pic/0/vcover_hz_pic2_1f6d55-2_74522814_1796288173996531/0"
   },
   {
     "id": "whale-store-xoxo",
@@ -1050,6 +1074,7 @@ export const archiveDramas = [
     "year": "2026",
     "title": "冰冻情人节",
     "titleEn": "Frozen Valentine",
+    "aliases": ["心动撞上冰山"],
     "startDate": "2026-02-12",
     "endDate": "2026-04-09",
     "weekday": "周四",
@@ -1745,6 +1770,7 @@ export const archiveDramas = [
     "title": "校园荷尔蒙",
     "titleEn": "Oxytoxin",
     "aliases": [
+      "氧毒素",
       "จุนใจไอดาว"
     ],
     "startDate": "2026-11-07",

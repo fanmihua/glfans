@@ -1,5 +1,6 @@
 // Names are identifiers, not prose. Unverified names keep their source spelling.
 export const verifiedSeries = [
+  { id: 'b-friend', zh: '忘情之谊', en: 'B.Friend Series', th: 'เจตนา (ไม่) ลืม', aliases: ['忘情之谊', 'B.Friend', 'B.Friend Series (Uncut Ver.)', 'เจตนา (ไม่) ลืม'], source: 'https://wetv.vip/zh-cn/play/1o1z21xk3ehu6j5' },
   {"id":"shock-me-girls","en":"Shock Me Girls","th":"รักช็อตใจ ยัยช็อตฟีล","aliases":["Shock Me Girls","รักช็อตใจ ยัยช็อตฟีล"],"source":"https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561"},
   {"id":"shock-me-girls-season-2","en":"Shock Me Girls Season 2","th":"รักช็อตใจ ยัยช็อตฟีล 2","aliases":["Shock Me Girls Season 2","รักช็อตใจ ยัยช็อตฟีล 2"],"source":"https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508"},
   { id: 'lucky-one', en: 'Lucky One: When Heaven Sent You', th: 'ที่ฟ้ามาโปรด', aliases: ['Lucky One', 'Lucky One: When Heaven Sent You', 'ที่ฟ้ามาโปรด'], source: 'https://x.com/WeTVThailand/status/2125887704349204879' },

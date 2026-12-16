@@ -711,6 +711,16 @@
       ],
       "premiereDate": "2026-11-28",
       "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508"
+    },
+    {
+      "id": "b-friend",
+      "name": "B.Friend Series",
+      "network": "WeTV",
+      "platforms": [
+        "WeTV"
+      ],
+      "premiereDate": "2025-06-01",
+      "sourceUrl": "https://wetv.vip/th/play/1o1z21xk3ehu6j5"
     }
   ],
   "events": [
@@ -3530,6 +3540,18 @@
       "needsReview": false
     },
     {
+      "id": "b-friend:ep:1",
+      "seriesId": "b-friend",
+      "episode": 1,
+      "date": "2025-06-01",
+      "airsAt": "2025-05-31T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/b4101vv5q20",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
+      "needsReview": false
+    },
+    {
       "id": "denied-love:ep:2",
       "seriesId": "denied-love",
       "episode": 2,
@@ -3539,6 +3561,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3262834/denied-love-1x02-forced-marriage-scheme",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "b-friend:ep:2",
+      "seriesId": "b-friend",
+      "episode": 2,
+      "date": "2025-06-08",
+      "airsAt": "2025-06-07T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/d4101160nz5",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
       "needsReview": false
     },
     {
@@ -3554,6 +3588,18 @@
       "needsReview": false
     },
     {
+      "id": "b-friend:ep:3",
+      "seriesId": "b-friend",
+      "episode": 3,
+      "date": "2025-06-15",
+      "airsAt": "2025-06-14T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/f4101ianyz4",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
+      "needsReview": false
+    },
+    {
       "id": "denied-love:ep:4",
       "seriesId": "denied-love",
       "episode": 4,
@@ -3563,6 +3609,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3262836/denied-love-1x04-episode-4",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "b-friend:ep:4",
+      "seriesId": "b-friend",
+      "episode": 4,
+      "date": "2025-06-22",
+      "airsAt": "2025-06-21T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/z4101ygjutf",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
       "needsReview": false
     },
     {
@@ -3590,6 +3648,18 @@
       "needsReview": false
     },
     {
+      "id": "b-friend:ep:5",
+      "seriesId": "b-friend",
+      "episode": 5,
+      "date": "2025-06-29",
+      "airsAt": "2025-06-28T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/f4101qopkfc",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
+      "needsReview": false
+    },
+    {
       "id": "whale-store-xoxo:ep:2",
       "seriesId": "whale-store-xoxo",
       "episode": 2,
@@ -3611,6 +3681,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3262838/denied-love-1x06-the-proud-cats-hug",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "b-friend:ep:6",
+      "seriesId": "b-friend",
+      "episode": 6,
+      "date": "2025-07-06",
+      "airsAt": "2025-07-05T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/e4101i3ggwz",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
       "needsReview": false
     },
     {
@@ -3650,6 +3732,18 @@
       "needsReview": false
     },
     {
+      "id": "b-friend:ep:7",
+      "seriesId": "b-friend",
+      "episode": 7,
+      "date": "2025-07-13",
+      "airsAt": "2025-07-12T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/f4101mnlwam",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
+      "needsReview": false
+    },
+    {
       "id": "whale-store-xoxo:ep:4",
       "seriesId": "whale-store-xoxo",
       "episode": 4,
@@ -3683,6 +3777,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3269912/only-you-1x01-episode-1",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "b-friend:ep:8",
+      "seriesId": "b-friend",
+      "episode": 8,
+      "date": "2025-07-20",
+      "airsAt": "2025-07-19T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/v4101ooq2yz",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
       "needsReview": false
     },
     {
@@ -3734,6 +3840,18 @@
       "needsReview": false
     },
     {
+      "id": "b-friend:ep:9",
+      "seriesId": "b-friend",
+      "episode": 9,
+      "date": "2025-07-27",
+      "airsAt": "2025-07-26T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/d4101xs5kyo",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
+      "needsReview": false
+    },
+    {
       "id": "whale-store-xoxo:ep:6",
       "seriesId": "whale-store-xoxo",
       "episode": 6,
@@ -3767,6 +3885,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3305706/harmony-secret-1x02-episode-2",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "b-friend:ep:10",
+      "seriesId": "b-friend",
+      "episode": 10,
+      "date": "2025-08-03",
+      "airsAt": "2025-08-02T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/r410196xtfz",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
       "needsReview": false
     },
     {
@@ -3815,6 +3945,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3305707/harmony-secret-1x03-episode-3",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "b-friend:ep:11",
+      "seriesId": "b-friend",
+      "episode": 11,
+      "date": "2025-08-10",
+      "airsAt": "2025-08-09T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/l41018wr8ba",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
       "needsReview": false
     },
     {
@@ -3899,6 +4041,18 @@
       "sourceUrl": "https://www.tvmaze.com/episodes/3305708/harmony-secret-1x04-episode-4",
       "sourceProvider": "tvmaze",
       "checkedAt": "2026-09-04T13:40:30.670Z",
+      "needsReview": false
+    },
+    {
+      "id": "b-friend:ep:12",
+      "seriesId": "b-friend",
+      "episode": 12,
+      "date": "2025-08-17",
+      "airsAt": "2025-08-16T17:00:00.000Z",
+      "sourceUrl": "https://wetv.vip/en/play/1o1z21xk3ehu6j5/b4101o60mw2",
+      "kind": "episode",
+      "sourceProvider": "WeTV",
+      "checkedAt": "2026-12-14T02:40:00.000Z",
       "needsReview": false
     },
     {

@@ -1,6 +1,6 @@
 {
   "policyVersion": "2026-09-02",
-  "generatedAt": "2026-12-12T19:18:30.209Z",
+  "generatedAt": "2026-12-16T06:40:53.103Z",
   "feedbackUrl": "https://github.com/fanmihua/glfans/issues/new?template=rights-feedback.yml",
   "statusDefinitions": {
     "source-audit-required": "公开前仍需核对原始来源、权利主体与使用边界；默认关闭下载。",
@@ -8,12 +8,12 @@
     "user-authorized-design": "用户已明确选择并授权用于本站的设计装饰；不自动开放下载或第三方复用。"
   },
   "summary": {
-    "total": 494,
+    "total": 513,
     "home": 7,
     "articleImages": 135,
     "memes": 209,
     "radioTracks": 12,
-    "cpImages": 130,
+    "cpImages": 149,
     "aboutImages": 1
   },
   "assets": [
@@ -5160,6 +5160,22 @@
       "publicDownload": false
     },
     {
+      "id": "cp-media:namtanfilm:assets/cp/gmmtv-next/lost-in-your-eyes-poster.webp",
+      "path": "assets/cp/gmmtv-next/lost-in-your-eyes-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "namtanfilm",
+        "title": "Lost in Your Eyes"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=TtMyOQrVHGE",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWMzG3pbYAA81qu.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
       "id": "cp-media:emibonnie:assets/cp/events/moonshadow-afterglow-2026.webp",
       "path": "assets/cp/events/moonshadow-afterglow-2026.webp",
       "category": "official-editorial-image",
@@ -5186,6 +5202,54 @@
       },
       "sourceUrl": "https://www.gmm-tv.com/news/4170/",
       "sourceImageUrl": "https://www.gmm-tv.com/cms/upload_file/news/pic/480x360/1b85445ed450075359742262d5100041.jpg",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:emibonnie:assets/cp/gmmtv-next/be-mine-poster.webp",
+      "path": "assets/cp/gmmtv-next/be-mine-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "emibonnie",
+        "title": "Be Mine"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=59xj48qtdJU",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWM35LhaMAAc7Jn.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:janjingjing:assets/cp/married-to-my-enemy.webp",
+      "path": "assets/cp/married-to-my-enemy.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "janjingjing",
+        "title": "Married to My Enemy"
+      },
+      "sourceUrl": "https://x.com/iQIYI_Thailand/status/2118308858385113110",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWW8mf8bMAI1sVv.jpg?name=orig",
+      "rightsHolder": "iQIYI Thailand",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:janjingjing:assets/cp/gmmtv-next/my-beautiful-enemy-poster.webp",
+      "path": "assets/cp/gmmtv-next/my-beautiful-enemy-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "janjingjing",
+        "title": "My Beautiful Enemy"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=7-IoE3BUu_U",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWMucb5aUAAKNwL.jpg?name=orig",
       "rightsHolder": "GMMTV",
       "rightsStatus": "source-audit-required",
       "useBasis": "editorial-reference-with-official-source",
@@ -5272,6 +5336,22 @@
       "publicDownload": false
     },
     {
+      "id": "cp-media:milklove:assets/cp/gmmtv-next/cherish-poster.webp",
+      "path": "assets/cp/gmmtv-next/cherish-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "milklove",
+        "title": "Cherish"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=DP6moz0WjXg",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWMnkdBaIAES3Qq.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
       "id": "cp-media:viewmim:assets/cp/bake-love-feeling-official-preview.webp",
       "path": "assets/cp/bake-love-feeling-official-preview.webp",
       "category": "official-editorial-image",
@@ -5283,6 +5363,22 @@
       "sourceUrl": "https://www.youtube.com/watch?v=NFFWV0X4i_c",
       "sourceImageUrl": "https://i.ytimg.com/vi/NFFWV0X4i_c/maxresdefault.jpg",
       "rightsHolder": "GMMTV OFFICIAL",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:viewmim:assets/cp/gmmtv-next/beyond-you-poster.webp",
+      "path": "assets/cp/gmmtv-next/beyond-you-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "viewmim",
+        "title": "Beyond You"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=6uVfmIS6Z8g",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWMTlawawAAO8SZ.jpg?name=orig",
+      "rightsHolder": "GMMTV",
       "rightsStatus": "source-audit-required",
       "useBasis": "editorial-reference-with-official-source",
       "publicDownload": false
@@ -5384,6 +5480,22 @@
       "publicDownload": false
     },
     {
+      "id": "cp-media:fayeatom:assets/cp/love-in-the-fast-lane.webp",
+      "path": "assets/cp/love-in-the-fast-lane.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "fayeatom",
+        "title": "Love in the Fast Lane"
+      },
+      "sourceUrl": "https://x.com/iQIYI_Thailand/status/2118317276843905195",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWXGVWKbEAAz40A.jpg?name=orig",
+      "rightsHolder": "iQIYI Thailand",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
       "id": "cp-media:tknur:assets/cp/dangerous-queen-special-official-preview.webp",
       "path": "assets/cp/dangerous-queen-special-official-preview.webp",
       "category": "official-editorial-image",
@@ -5395,6 +5507,38 @@
       "sourceUrl": "https://www.youtube.com/watch?v=mML5eJ5o1PE",
       "sourceImageUrl": "https://i.ytimg.com/vi/mML5eJ5o1PE/maxresdefault.jpg",
       "rightsHolder": "Snur Entertainment",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:tanzanook:assets/cp/yes-maybe-no-official-preview.webp",
+      "path": "assets/cp/yes-maybe-no-official-preview.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "tanzanook",
+        "title": "YES maybe NO"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=AWnUGoONk_o",
+      "sourceImageUrl": "https://i.ytimg.com/vi/AWnUGoONk_o/maxresdefault.jpg",
+      "rightsHolder": "Kongthup’s Channel",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:kapookciize:assets/cp/gmmtv-next/be-mine-poster.webp",
+      "path": "assets/cp/gmmtv-next/be-mine-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "kapookciize",
+        "title": "Be Mine"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=59xj48qtdJU",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWM35LhaMAAc7Jn.jpg?name=orig",
+      "rightsHolder": "GMMTV",
       "rightsStatus": "source-audit-required",
       "useBasis": "editorial-reference-with-official-source",
       "publicDownload": false
@@ -5416,17 +5560,145 @@
       "publicDownload": false
     },
     {
-      "id": "cp-media:tanzanook:assets/cp/yes-maybe-no-official-preview.webp",
-      "path": "assets/cp/yes-maybe-no-official-preview.webp",
+      "id": "cp-media:noonpraewa:assets/cp/hidden-heart-official-preview.webp",
+      "path": "assets/cp/hidden-heart-official-preview.webp",
       "category": "official-editorial-image",
       "context": {
         "kind": "cp",
-        "slug": "tanzanook",
-        "title": "YES maybe NO"
+        "slug": "noonpraewa",
+        "title": "Hidden Heart"
       },
-      "sourceUrl": "https://www.youtube.com/watch?v=AWnUGoONk_o",
-      "sourceImageUrl": "https://i.ytimg.com/vi/AWnUGoONk_o/maxresdefault.jpg",
-      "rightsHolder": "Kongthup’s Channel",
+      "sourceUrl": "https://www.youtube.com/watch?v=DBfacLBfsrA",
+      "sourceImageUrl": "https://i.ytimg.com/vi/DBfacLBfsrA/maxresdefault.jpg",
+      "rightsHolder": "Star Hunter Entertainment",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:nychaprim:assets/cp/gmmtv-next/safety-flirt-poster.webp",
+      "path": "assets/cp/gmmtv-next/safety-flirt-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "nychaprim",
+        "title": "Safety Flirt"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=StQ47CcKciE",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWM9TSmaUAAT8Q_.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:sangtacare:assets/cp/gmmtv-next/be-mine-poster.webp",
+      "path": "assets/cp/gmmtv-next/be-mine-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "sangtacare",
+        "title": "Be Mine"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=59xj48qtdJU",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWM35LhaMAAc7Jn.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:yoghurtpang:assets/cp/gmmtv-next/be-mine-poster.webp",
+      "path": "assets/cp/gmmtv-next/be-mine-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "yoghurtpang",
+        "title": "Be Mine"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=59xj48qtdJU",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWM35LhaMAAc7Jn.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:pahnfond:assets/cp/wish-upon-a-star-official-preview.webp",
+      "path": "assets/cp/wish-upon-a-star-official-preview.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "pahnfond",
+        "title": "Wish Upon a Star"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=gniuiRNJh10",
+      "sourceImageUrl": "https://i.ytimg.com/vi/gniuiRNJh10/maxresdefault.jpg",
+      "rightsHolder": "GMMTV OFFICIAL",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:pahnfond:assets/cp/gmmtv-next/kiss-me-stranger-poster.webp",
+      "path": "assets/cp/gmmtv-next/kiss-me-stranger-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "pahnfond",
+        "title": "Kiss Me, Stranger"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=oELD3rBjA0k",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWMgcJzbEAAxNfu.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:tonkhawwaifha:assets/cp/gmmtv-next/above-her-class-poster.webp",
+      "path": "assets/cp/gmmtv-next/above-her-class-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "tonkhawwaifha",
+        "title": "Above Her Class"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=-1jb8AVZOro",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWMWkbSaYAAaVSa.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-media:jaoyingmewnich:assets/cp/gmmtv-next/loves-echoes-poster.webp",
+      "path": "assets/cp/gmmtv-next/loves-echoes-poster.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "jaoyingmewnich",
+        "title": "Love’s Echoes"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=zPQOTSkbBHs",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HWMbi7SakAElSfX.jpg?name=orig",
+      "rightsHolder": "GMMTV",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-journal:Kdyph-0nKwc",
+      "path": "assets/cp/media/Kdyph-0nKwc.webp",
+      "category": "official-editorial-image",
+      "context": {
+        "kind": "cp",
+        "slug": "kapookciize",
+        "title": "ไม่ชอบเลยที่ชอบเธอ (I don’t like that I like you)"
+      },
+      "sourceUrl": "https://www.gmm-tv.com/contents/VLbpx/",
+      "sourceImageUrl": "https://i.ytimg.com/vi/Kdyph-0nKwc/maxresdefault.jpg",
+      "rightsHolder": "GMMTV RECORDS",
       "rightsStatus": "source-audit-required",
       "useBasis": "editorial-reference-with-official-source",
       "publicDownload": false
@@ -6904,6 +7176,70 @@
       "publicDownload": false
     },
     {
+      "id": "cp-notice:shellypundao-joint-work-concluded:th",
+      "path": "assets/cp/notices/shellypundao-2026-10-01-th-1.webp",
+      "category": "official-announcement",
+      "context": {
+        "kind": "cp",
+        "slug": "aomshelly",
+        "title": "shellypundao-joint-work-concluded"
+      },
+      "sourceUrl": "https://x.com/MotionMindsEntt/status/2105628905092915400",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HTiyU5sbAAAPAeP.jpg",
+      "rightsHolder": "Motion Minds Entertainment",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-notice:shellypundao-joint-work-concluded:th",
+      "path": "assets/cp/notices/shellypundao-2026-10-01-th-2.webp",
+      "category": "official-announcement",
+      "context": {
+        "kind": "cp",
+        "slug": "aomshelly",
+        "title": "shellypundao-joint-work-concluded"
+      },
+      "sourceUrl": "https://x.com/MotionMindsEntt/status/2105628905092915400",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HTiyU5pacAEYxAG.jpg",
+      "rightsHolder": "Motion Minds Entertainment",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-notice:shellypundao-joint-work-concluded:en",
+      "path": "assets/cp/notices/shellypundao-2026-10-01-en-1.webp",
+      "category": "official-announcement",
+      "context": {
+        "kind": "cp",
+        "slug": "aomshelly",
+        "title": "shellypundao-joint-work-concluded"
+      },
+      "sourceUrl": "https://x.com/MotionMindsEntt/status/2105628905092915400",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HTiyU5vbwAEmzUv.jpg",
+      "rightsHolder": "Motion Minds Entertainment",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
+      "id": "cp-notice:shellypundao-joint-work-concluded:en",
+      "path": "assets/cp/notices/shellypundao-2026-10-01-en-2.webp",
+      "category": "official-announcement",
+      "context": {
+        "kind": "cp",
+        "slug": "aomshelly",
+        "title": "shellypundao-joint-work-concluded"
+      },
+      "sourceUrl": "https://x.com/MotionMindsEntt/status/2105628905092915400",
+      "sourceImageUrl": "https://pbs.twimg.com/media/HTiyU5pacAAI2hB.jpg",
+      "rightsHolder": "Motion Minds Entertainment",
+      "rightsStatus": "source-audit-required",
+      "useBasis": "editorial-reference-with-official-source",
+      "publicDownload": false
+    },
+    {
       "id": "cp-notice:tanyada-joint-work-concluded:th",
       "path": "assets/cp/notices/tanyada-2026-06-02-th.webp",
       "category": "official-announcement",
@@ -7214,38 +7550,6 @@
       "useBasis": "user-selected-figma-brand-decoration",
       "publicDownload": false,
       "checkedAt": "2026-10-29"
-    },
-    {
-      "id": "cp-media:janjingjing:assets/cp/married-to-my-enemy.webp",
-      "path": "assets/cp/married-to-my-enemy.webp",
-      "category": "official-editorial-image",
-      "context": {
-        "kind": "cp",
-        "slug": "janjingjing",
-        "title": "Married to My Enemy"
-      },
-      "sourceUrl": "https://x.com/iQIYI_Thailand/status/2118308858385113110",
-      "sourceImageUrl": "https://pbs.twimg.com/media/HWW8mf8bMAI1sVv.jpg?name=orig",
-      "rightsHolder": "iQIYI Thailand",
-      "rightsStatus": "source-audit-required",
-      "useBasis": "editorial-reference-with-official-source",
-      "publicDownload": false
-    },
-    {
-      "id": "cp-media:fayeatom:assets/cp/love-in-the-fast-lane.webp",
-      "path": "assets/cp/love-in-the-fast-lane.webp",
-      "category": "official-editorial-image",
-      "context": {
-        "kind": "cp",
-        "slug": "fayeatom",
-        "title": "Love in the Fast Lane"
-      },
-      "sourceUrl": "https://x.com/iQIYI_Thailand/status/2118317276843905195",
-      "sourceImageUrl": "https://pbs.twimg.com/media/HWXGVWKbEAAz40A.jpg?name=orig",
-      "rightsHolder": "iQIYI Thailand",
-      "rightsStatus": "source-audit-required",
-      "useBasis": "editorial-reference-with-official-source",
-      "publicDownload": false
     }
   ]
 }

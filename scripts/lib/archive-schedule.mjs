@@ -1,9 +1,36 @@
 // Read public Next.js payloads as JSON only. Never execute scripts from a source page.
-export function readPayloadList(html, key) {
-  const chunks = [...html.matchAll(/self\.__next_f\.push\((.*?)\)<\/script>/gs)].flatMap((match) => {
+function flightChunks(html) {
+  return [...html.matchAll(/self\.__next_f\.push\((.*?)\)<\/script>/gs)].flatMap((match) => {
     try { const value = JSON.parse(match[1]); return typeof value[1] === 'string' ? [value[1]] : []; }
     catch { return []; }
   }).join('');
+}
+
+export function detailCountry(html, expected) {
+  if (expected.id == null || !expected.slug) throw new Error('Missing upcoming series identity.');
+  const chunks = flightChunks(html);
+  function search(node) {
+    if (!node || typeof node !== 'object') return;
+    const series = node.initialSeries;
+    if (series?.id === expected.id && series.slug === expected.slug && typeof series.country === 'string' && series.country.trim()) return series.country;
+    for (const child of Object.values(node)) {
+      const found = search(child);
+      if (found) return found;
+    }
+  }
+  for (const line of chunks.split('\n')) {
+    const payload = line.slice(line.indexOf(':') + 1);
+    if (!payload.includes('"initialSeries"')) continue;
+    let tree;
+    try { tree = JSON.parse(payload); } catch { continue; }
+    const country = search(tree);
+    if (country) return country;
+  }
+  throw new Error('Unverified country for ' + expected.slug);
+}
+
+export function readPayloadList(html, key) {
+  const chunks = flightChunks(html);
   const marker = `"${key}":`;
   const lists = [];
   for (let at = chunks.indexOf(marker); at >= 0; at = chunks.indexOf(marker, at + marker.length)) {

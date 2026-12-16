@@ -1,6 +1,14 @@
 {
   "version": 1,
   "checkedAt": "2026-09-30T08:42:35Z",
+  "unconfirmedPremieres": [
+    {
+      "seriesId": "dangerous-queen-special",
+      "date": "2026-12-27",
+      "reason": "The announced December 27 cinema screening does not confirm a streaming premiere.",
+      "sourceUrl": "https://x.com/Snurrofficial"
+    }
+  ],
   "series": [
     {
       "id": "under-her-rules",

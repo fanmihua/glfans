@@ -1,3 +1,4 @@
+import { decemberCpProfiles, addDecemberCredits } from './cp-december-data.js';
 import { gmmtvNextCpProfiles, addGmmtvNextProjects } from './cp-gmmtv-next-data.js';
 import { cpPortraitUpdates } from './cp-portrait-updates.js';
 import { relatedCpsForWork } from './cp-work-order.js';
@@ -100,10 +101,11 @@ export const cpProfiles = [
   ...expandedCpProfiles,
   ...announcedCpProfiles.filter(cp => !additionalCpProfiles.some(extra => extra.id === cp.id)),
   ...additionalCpProfiles,
+  ...decemberCpProfiles,
   ...oct16CpProfiles,
   ...shadesCpProfiles,
   ...gmmtvNextCpProfiles,
-].map(addSharedWorks).map(addOct16SharedWorks).map(completeShadesRelationship).map(cp => ({ ...cp, ...cpPortraitUpdates[cp.id], works: cp.works.map(work => work.relationship === 'supporting' && cpPortraitUpdates[cp.id] ? { ...work, image: cpPortraitUpdates[cp.id].image, imageFit: 'contain', imageCaption: {zh:'演员合照',en:'Cast portrait',th:'ภาพนักแสดง'} } : work), upcoming: [...(cp.upcoming || []), ...(cpProjectUpdates[cp.id] || [])], events: cpEventUpdates[cp.id] || cp.events, members: cp.members.map(enrichMember) })).map(addGmmtvNextProjects);
+].map(addSharedWorks).map(addOct16SharedWorks).map(completeShadesRelationship).map(cp => ({ ...cp, ...cpPortraitUpdates[cp.id], works: cp.works.map(work => work.relationship === 'supporting' && cpPortraitUpdates[cp.id] ? { ...work, image: cpPortraitUpdates[cp.id].image, imageFit: 'contain', imageCaption: {zh:'演员合照',en:'Cast portrait',th:'ภาพนักแสดง'} } : work), upcoming: [...(cp.upcoming || []), ...(cpProjectUpdates[cp.id] || [])], events: cpEventUpdates[cp.id] || cp.events, members: cp.members.map(enrichMember) })).map(addGmmtvNextProjects).map(addDecemberCredits);
 
 export function findCp(id) { return cpProfiles.find((cp) => cp.id === id); }
 export function cpsForWork(id) { return relatedCpsForWork(cpProfiles, id); }

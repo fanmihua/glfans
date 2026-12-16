@@ -2,6 +2,92 @@
 // and the earliest work in this collection is NOT an inferred CP formation date.
 import { childForCp } from './cp-children.js';
 export const personalMilestones = {
+  myyuchanya: [{
+    id: 'chanya-love-sea', date: '2024', lane: 1, kind: 'personalWork', title: 'Love Sea',
+    source: 'https://www.iq.com/wiki/en_us/album/love-sea-2024-20dsth66os5', publisher: 'iQIYI',
+    description: {
+      zh: 'Chanya 与 Aya 合作出演《海洋之恋》，两人还一起演唱了插曲《Tell Me Please》。',
+      en: 'Chanya and Aya appeared in Love Sea and sang the duet Tell Me Please for its soundtrack.',
+      th: 'ชัญญ่าและอายะร่วมแสดงใน ต้องรักมหาสมุทร และร้องเพลงประกอบซีรีส์ บอกก่อนได้ไหม ด้วยกัน',
+    },
+    url: 'https://www.youtube.com/watch?v=6R800qIvVPM',
+  }],
+  arhoungpamp: [{
+    id: 'arhoung-lucky-one', date: '2026', lane: 0, kind: 'personalWork', title: 'Lucky One: When Heaven Sent You',
+    source: 'https://x.com/WeTVThailand/status/2125887704349204879', publisher: 'WeTV Thailand', workId: 'lucky-one',
+    description: {
+      zh: 'WeTV 公布 Arhoung 与 Zara 合作的新剧，首播日期待定。',
+      en: 'WeTV announced a new series starring Arhoung and Zara. The premiere date is pending.',
+      th: 'WeTV ประกาศซีรีส์เรื่องใหม่ของอาฮ๋วงและซาร่า ยังไม่กำหนดวันออกอากาศ',
+    },
+  }],
+  tinanana: [{
+    id: 'nana-club-friday', date: '2025', lane: 1, kind: 'personalWork', title: 'Club Friday · ความดีชนะใจ',
+    source: 'https://www.youtube.com/watch?v=_Lrpshw7BOM', publisher: 'CHANGE2561',
+    description: {
+      zh: 'Nana 与 Tai Chutima 出演《星期五俱乐部》的《以善赢心》单元。',
+      en: 'Nana and Tai Chutima starred in the Club Friday story ความดีชนะใจ.',
+      th: 'นาน่า ศวรรยา ร่วมแสดงกับต่าย ชุติมา ใน Club Friday ตอน ความดีชนะใจ',
+    },
+  }],
+  nattpitcha: [{
+    id: 'pitcha-my-sugar-lady', date: '2026', lane: 1, kind: 'personalWork', title: 'My Sugar Lady',
+    source: 'https://entertainment.trueid.net/detail/KxpeaNEKddKj', publisher: 'TrueID',
+    description: {
+      zh: '《My Sugar Lady》公布首张海报，由 Pitcha 与 Gina 主演。',
+      en: 'The first poster for My Sugar Lady features leads Pitcha and Gina.',
+      th: 'โปสเตอร์แรกของ ขวัญใจคุณหนูแม่ยก เปิดตัวพิชชาและจีน่าในบทนำ',
+    },
+  }],
+  spritepiano: [{
+    id: 'sprite-beneath-the-moons-shadow', date: '2026', lane: 0, kind: 'personalWork', title: 'Beneath the Moon’s Shadow',
+    source: 'https://entertainment.trueid.net/detail/yQEpjWnzxAYB', publisher: 'TrueID',
+    description: {
+      zh: 'Sprite 与 Boom 合作出演 ESC Studio 的竖屏悬疑短剧《Beneath the Moon’s Shadow》。',
+      en: 'Sprite and Boom teamed up for ESC Studio’s vertical mystery series Beneath the Moon’s Shadow.',
+      th: 'สไปร์ทและบูมร่วมแสดงในซีรีส์สืบสวนแนวตั้ง ปริศนาใต้เงาจันทร์ ของ ESC Studio',
+    },
+  }],
+  engfacharlotte: [{
+    id: 'under-her-rules-guests', date: '2026', lane: 'joint', kind: 'sharedWork', title: 'Under Her Rules',
+    source: 'https://www.atenny.com/tv/kpudff40-under-her-rules', publisher: 'Atenny', workId: 'under-her-rules',
+    description: {
+      zh: '《她的规则》的演员名单中也有 Engfa 与 Charlotte。该剧由 Aoom 与 Meena 主演。',
+      en: 'Engfa and Charlotte are also credited in Under Her Rules, starring Aoom and Meena.',
+      th: 'อิงฟ้าและชาล็อตมีชื่ออยู่ในรายชื่อนักแสดงของ Under Her Rules นำแสดงโดยอุ้มและมีนา',
+    },
+  }],
+  nattyyeepun: [{
+    id: 'natty-black-valentine', date: '2025', lane: 0, kind: 'personalWork', title: 'Black Valentine',
+    source: 'https://thetvdb.com/series/black-valentine', publisher: 'TheTVDB',
+    description: { zh: 'Natty 在短剧《黑色情人节》中饰演 Love。', en: 'Natty played Love in the short series Black Valentine.', th: 'นัทตี้รับบทเลิฟในซีรีส์สั้น Black Valentine' },
+  }, {
+    id: 'natty-khemjira', date: '2025', lane: 0, kind: 'personalWork', title: 'Khemjira',
+    source: 'https://thetvdb.com/series/khemjira', publisher: 'TheTVDB',
+    description: {
+      zh: '《灵魂重生》中，Natty 饰演 Jintana，Nycha Nichapat 饰演 Da。',
+      en: 'Natty played Jintana alongside Nycha Nichapat as Da.',
+      th: 'นัทตี้รับบทจินตนา ส่วนณิชา ณิชาพัชร์รับบทดา',
+    },
+  }],
+  nychachacha: [{
+    id: 'nycha-khemjira', date: '2025', lane: 0, kind: 'personalWork', title: 'Khemjira',
+    source: 'https://www.mintmagth.com/story/love-on-hire-nycha-chacha', publisher: 'Mint Magazine',
+    description: { zh: 'Nycha 饰演 Da。', en: 'Nycha played Da.', th: 'ณิชารับบทดา' },
+  }, {
+    id: 'nycha-frozen-valentine', date: '2026', lane: 0, kind: 'personalWork', title: 'Frozen Valentine',
+    source: 'https://www.mintmagth.com/story/love-on-hire-nycha-chacha', publisher: 'Mint Magazine', workId: 'frozen-valentine',
+    description: { zh: 'Nycha 饰演 Mint。', en: 'Nycha played Mint.', th: 'ณิชารับบทมิ้น' },
+  }],
+  mablepangjie: [{
+    id: 'the-rules-cast', date: '2026', lane: 'joint', kind: 'sharedWork', title: 'The Rules',
+    source: 'https://www.viu.com/ott/th/articles/the-rules-midnight-horror-series/', publisher: 'Viu',
+    description: {
+      zh: 'Viu 在《The Rules》开机报道中将 Mable 与 Pangjie 列入演员阵容。',
+      en: 'Viu named Mable and Pangjie in the cast of The Rules in its production launch report.',
+      th: 'Viu ระบุชื่อเมเบิ้ลและแป้งจี่ในรายชื่อนักแสดง The Rules ในข่าวเปิดกล้อง',
+    },
+  }],
   namtanfilm: [
     { id: 'namtan-who-are-you', date: '2020', lane: 0, kind: 'personalWork', title: 'Who Are You', source: 'https://www.gmmgrammy.com/newsroom/news-single.php?id=7472', publisher: 'GMM Grammy', description: { zh: 'Namtan 主演悬疑校园剧，分饰 Meen 与 Mind。', en: 'Namtan stars as Meen and Mind in the mystery drama.', th: 'Namtan แสดงนำเป็นมีนและมายในซีรีส์แนวลึกลับ' } },
     { id: 'film-home-school', date: '2023', lane: 1, kind: 'personalWork', title: 'Home School', source: 'https://www.gmm-tv.com/contents/playlist/G7m8J/?v=8jbx6', publisher: 'GMMTV', description: { zh: 'Film 出演《Home School》，并与剧组一同参加 School Rangers。', en: 'Film appears in Home School and joins its cast on School Rangers.', th: 'Film ร่วมแสดง Home School และออกรายการ School Rangers กับทีมนักแสดง' } },

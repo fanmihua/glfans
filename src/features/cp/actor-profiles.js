@@ -949,3 +949,28 @@ for (const [name, heightCm, source] of [
 ]) {
   Object.assign(actorProfiles[name], { heightCm, checkedAt: '2026-10-09', additionalReferences: [{ url: source, kind: 'agency' }] });
 }
+
+const bFriendCast = {
+  source: 'https://www.youtube.com/watch?v=_Jburdn-pWk', sourceKind: 'producer', checkedAt: '2026-12-16',
+  additionalReferences: [{ url: 'https://www.youtube.com/watch?v=NC6J-vV8AdQ', kind: 'media' }],
+};
+const loveOnHireCast = {
+  source: 'https://www.mintmagth.com/story/love-on-hire-nycha-chacha', sourceKind: 'media', checkedAt: '2026-12-16',
+  additionalReferences: [{ url: 'https://wetv.vip/en/play/4w64qxojf3p58dw', kind: 'publisher' }],
+};
+Object.assign(actorProfiles, {
+  'Zara Rada Sommer': {
+    fullName: 'Rada Sommer', birthday: '2003-11-04', x: 'zarajrchy3',
+    source: 'https://glspotlight.com/actresses/zara-rada-sommer', sourceKind: 'catalogue', checkedAt: '2026-12-16',
+    additionalReferences: [{ url: 'https://x.com/zarajrchy3/status/2125919100413296923', kind: 'artist' }],
+  },
+  'Pai Chatnapha Khiaokham': { ...bFriendCast, fullName: 'Chatnapha Khiaokham', instagram: 'cnp_orio' },
+  'FayFay Thittayaporn Prasertsom': { ...bFriendCast, fullName: 'Thittayaporn Prasertsom', instagram: 'f.fayfayy' },
+  'Lin Malin Sae-lim': {
+    fullName: 'Malin Sae-lim', birthday: '1996-07-24', instagram: 'malinmln',
+    source: 'https://thaiglhub.com/artist-profiles/lin/', sourceKind: 'catalogue', checkedAt: '2026-12-16',
+    additionalReferences: [{ url: 'https://centipedia.org/articles/petrichor-the-series', kind: 'catalogue' }],
+  },
+  'Nycha Nichapat Sujipinyo': { ...loveOnHireCast, fullName: 'Nichapat Sujipinyo', birthday: '2001-09-29', instagram: 'nycha.su', x: 'nychasu' },
+  'Chacha Kanokrak Ngamlikitlert': { ...loveOnHireCast, fullName: 'Kanokrak Ngamlikitlert', birthday: '2003-05-05', instagram: 'chachaur3', x: 'chachakanokrak' },
+});
