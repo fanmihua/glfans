@@ -117,7 +117,9 @@ test('upcoming projects use real official previews or explicit announcements wit
 });
 
 test('September official projects belong to the announced screen pairing', () => {
-  const upcoming = { milklove:'ditto', viewmim:'bake-love-feeling', andalookkaew:'remain', tknur:'dangerous-queen-special', jessietungpang:'love-in-bloom', janjingjing:'married-to-my-enemy', friendpalm:'resonance', tanzanook:'yes-maybe-no' };
+  const upcoming = { milklove:'ditto', viewmim:'bake-love-feeling', andalookkaew:'remain', jessietungpang:'love-in-bloom', janjingjing:'married-to-my-enemy', friendpalm:'resonance', tanzanook:'yes-maybe-no' };
+  assert.equal(findCp('tknur').works.filter(work => work.id === 'dangerous-queen-special').length, 1);
+  assert.ok(!findCp('tknur').upcoming.some(work => work.id === 'dangerous-queen-special'));
   for (const [cpId, workId] of Object.entries(upcoming)) assert.ok(findCp(cpId).upcoming.some(work => work.id === workId), cpId);
   assert.ok(findCp('ginjay').works.some(work => work.id === 'love-on-hire'));
   assert.ok(!findCp('enjoyjune').works.some(work => work.id === 'love-on-hire'));

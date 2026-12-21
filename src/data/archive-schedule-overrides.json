@@ -1,15 +1,17 @@
 {
   "version": 1,
   "checkedAt": "2026-09-30T08:42:35Z",
-  "unconfirmedPremieres": [
-    {
-      "seriesId": "dangerous-queen-special",
-      "date": "2026-12-27",
-      "reason": "The announced December 27 cinema screening does not confirm a streaming premiere.",
-      "sourceUrl": "https://x.com/Snurrofficial"
-    }
-  ],
+  "unconfirmedPremieres": [],
   "series": [
+    {
+      "id": "shock-me-girls-season-2",
+      "name": "Shock Me Girls Season 2",
+      "network": "TikTok",
+      "platforms": ["TikTok"],
+      "premiereDate": "2026-11-28",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508",
+      "checkedAt": "2026-12-21T02:08:10.269Z"
+    },
     {
       "id": "under-her-rules",
       "name": "Under Her Rules",
@@ -170,6 +172,28 @@
       "sourceUrl": "https://x.com/Ch3Thailand_33/status/2120079011669836079",
       "checkedAt": "2026-11-16T07:30:00Z",
       "sourceProvider": "official"
+    },
+    {
+      "id": "dangerous-queen-special",
+      "name": "Dangerous Queen Special Edition",
+      "network": "Snur Entertainment",
+      "platforms": [
+        "YouTube"
+      ],
+      "premiereDate": "2026-12-27",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "checkedAt": "2026-12-21T02:08:10.269Z"
+    },
+    {
+      "id": "built-in-love-special",
+      "name": "Built in Love · WeTV VIP Special",
+      "network": "WeTV VIP",
+      "platforms": [
+        "WeTV"
+      ],
+      "premiereDate": "2026-12-30",
+      "sourceUrl": "https://x.com/SOHartist/status/2133064577638089165",
+      "checkedAt": "2026-12-21T02:08:10.269Z"
     }
   ],
   "events": [
@@ -385,14 +409,14 @@
       "id": "built-in-love:ep:9",
       "seriesId": "built-in-love",
       "episode": 9,
-      "airsAt": "2026-12-16T13:30:00Z",
-      "date": "2026-12-16",
+      "airsAt": "2026-12-23T13:30:00Z",
+      "date": "2026-12-23",
       "kind": "episode",
-      "sourceUrl": "https://www.youtube.com/watch?v=nLUGPmoh8vs",
+      "sourceUrl": "https://x.com/SOHartist/status/2133064577638089165",
       "sourceProvider": "official",
-      "checkedAt": "2026-12-07T01:57:57.548Z",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
       "needsReview": false,
-      "dateSourceUrl": "https://www.tvmaze.com/episodes/3805459/built-in-love-1x09-episode-9"
+      "dateSourceUrl": "https://x.com/SOHartist/status/2133064577638089165"
     },
     {
       "id": "love-on-hire:ep:10",
@@ -656,6 +680,213 @@
       "needsReview": false,
       "dateSourceUrl": "https://www.tvmaze.com/episodes/3807390/under-her-rules-1x04-episode-4",
       "sourceProvider": "official"
+    },
+    {
+      "id": "built-in-love-special:premiere",
+      "seriesId": "built-in-love-special",
+      "episode": null,
+      "airsAt": null,
+      "date": "2026-12-30",
+      "kind": "premiere",
+      "sourceUrl": "https://x.com/SOHartist/status/2133064577638089165",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false,
+      "replaces": "built-in-love:ep:10"
+    },
+    {
+      "id": "dangerous-queen-special:ep:1",
+      "seriesId": "dangerous-queen-special",
+      "episode": 1,
+      "date": "2026-12-27",
+      "airsAt": "2026-12-27T13:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "dangerous-queen-special:ep:2",
+      "seriesId": "dangerous-queen-special",
+      "episode": 2,
+      "date": "2027-01-03",
+      "airsAt": "2027-01-03T13:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "dangerous-queen-special:ep:3",
+      "seriesId": "dangerous-queen-special",
+      "episode": 3,
+      "date": "2027-01-10",
+      "airsAt": "2027-01-10T13:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "dangerous-queen-special:ep:4",
+      "seriesId": "dangerous-queen-special",
+      "episode": 4,
+      "date": "2027-01-17",
+      "airsAt": "2027-01-17T13:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "dangerous-queen-special:ep:5",
+      "seriesId": "dangerous-queen-special",
+      "episode": 5,
+      "date": "2027-01-24",
+      "airsAt": "2027-01-24T13:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "dangerous-queen-special:ep:6",
+      "seriesId": "dangerous-queen-special",
+      "episode": 6,
+      "date": "2027-01-31",
+      "airsAt": "2027-01-31T13:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "dangerous-queen-special:ep:7",
+      "seriesId": "dangerous-queen-special",
+      "episode": 7,
+      "date": "2027-02-07",
+      "airsAt": "2027-02-07T13:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://thaiglhub.com/wp-content/uploads/2026/12/Image-12-19-26-at-9.13-AM.jpeg",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:6",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 6,
+      "date": "2026-12-11",
+      "airsAt": "2026-12-11T13:00:00.000Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7717979055680703764",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:7",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 7,
+      "date": "2026-12-12",
+      "airsAt": "2026-12-12T13:00:00.000Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7718321141621820679",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:8",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 8,
+      "date": "2026-12-13",
+      "airsAt": "2026-12-13T13:00:00.000Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7718646531473149192",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:9",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 9,
+      "date": "2026-12-18",
+      "airsAt": "2026-12-18T13:00:00.000Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7720346140784217364",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:10",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 10,
+      "date": "2026-12-19",
+      "airsAt": "2026-12-19T13:00:00.000Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7720691717757865237",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "shock-me-girls-season-2:ep:11",
+      "seriesId": "shock-me-girls-season-2",
+      "episode": 11,
+      "date": "2026-12-20",
+      "airsAt": "2026-12-20T13:21:50.000Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.tiktok.com/@shockmegirls.official/video/7721375801274436885",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
+    },
+    {
+      "id": "my-boss-i-love-you:ep:5",
+      "seriesId": "my-boss-i-love-you",
+      "episode": 5,
+      "date": "2026-12-26",
+      "airsAt": "2026-12-26T15:30:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=oJP9UAkclgY",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.gagaoolala.com/en/videos/10089/my-boss-i-love-you-2026-e05"
+    },
+    {
+      "id": "under-her-rules:ep:8",
+      "seriesId": "under-her-rules",
+      "episode": 8,
+      "date": "2026-12-26",
+      "airsAt": "2026-12-26T13:00:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=HwCXcCPDmyc",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false,
+      "dateSourceUrl": "https://www.tvmaze.com/episodes/3807395/under-her-rules-1x08-episode-8"
+    },
+    {
+      "id": "love-on-hire:ep:10",
+      "seriesId": "love-on-hire",
+      "episode": 10,
+      "date": "2026-12-17",
+      "airsAt": "2026-12-17T13:00:00Z",
+      "kind": "episode",
+      "sourceUrl": "https://www.youtube.com/watch?v=XrisUDW0Ziw",
+      "sourceProvider": "official",
+      "checkedAt": "2026-12-21T02:08:10.269Z",
+      "needsReview": false
     }
   ]
 }

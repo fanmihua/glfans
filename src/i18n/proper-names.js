@@ -1,5 +1,6 @@
 // Names are identifiers, not prose. Unverified names keep their source spelling.
 export const verifiedSeries = [
+  { id: 'dangerous-queen-special', en: 'Dangerous Queen Special Edition', th: 'คนโปรดของควีน Special Edition', aliases: ['Dangerous Queen Special Edition', 'Dangerous Queen The Series Special Edition', 'คนโปรดของควีน Special Edition'], source: 'https://www.youtube.com/watch?v=6zTkAcXZIxg' },
   { id: 'b-friend', zh: '忘情之谊', en: 'B.Friend Series', th: 'เจตนา (ไม่) ลืม', aliases: ['忘情之谊', 'B.Friend', 'B.Friend Series (Uncut Ver.)', 'เจตนา (ไม่) ลืม'], source: 'https://wetv.vip/zh-cn/play/1o1z21xk3ehu6j5' },
   {"id":"shock-me-girls","en":"Shock Me Girls","th":"รักช็อตใจ ยัยช็อตฟีล","aliases":["Shock Me Girls","รักช็อตใจ ยัยช็อตฟีล"],"source":"https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561"},
   {"id":"shock-me-girls-season-2","en":"Shock Me Girls Season 2","th":"รักช็อตใจ ยัยช็อตฟีล 2","aliases":["Shock Me Girls Season 2","รักช็อตใจ ยัยช็อตฟีล 2"],"source":"https://www.tiktok.com/@shockmegirls.official/video/7713143509036895508"},

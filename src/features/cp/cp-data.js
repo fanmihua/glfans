@@ -12,6 +12,20 @@ import { expandedCpProfiles, announcedCpProfiles } from './cp-expanded-data.js';
 import { enrichMember } from './member-profiles.js';
 import { cpEventUpdates } from './cp-event-updates.js';
 import { cpProjectUpdates } from './cp-project-updates.js';
+import { archiveDramas } from '../../data/archive-dramas.js';
+
+// A dated archive entry supplies the calendar link for an existing announcement.
+const scheduledWorks = new Map(archiveDramas.filter(work => work.startDate).map(work => [work.id, work]));
+function resolveScheduledWorks(cp) {
+  const dated = cp.upcoming.filter(work => scheduledWorks.has(work.id));
+  if (!dated.length) return cp;
+  const works = [...cp.works];
+  for (const { id, source } of dated) {
+    const archive = scheduledWorks.get(id);
+    if (!works.some(work => work.id === id)) works.push({ id, title: archive.titleEn, year: archive.year, source });
+  }
+  return { ...cp, works, upcoming: cp.upcoming.filter(work => !scheduledWorks.has(work.id)) };
+}
 export const verifiedAt = '2026-09-30';
 const gm = (id) => `https://www.gmm-tv.com/artists/view/${id}/`;
 const person = (name, instagram, x, source) => ({ name, instagram, x, source });
@@ -105,7 +119,7 @@ export const cpProfiles = [
   ...oct16CpProfiles,
   ...shadesCpProfiles,
   ...gmmtvNextCpProfiles,
-].map(addSharedWorks).map(addOct16SharedWorks).map(completeShadesRelationship).map(cp => ({ ...cp, ...cpPortraitUpdates[cp.id], works: cp.works.map(work => work.relationship === 'supporting' && cpPortraitUpdates[cp.id] ? { ...work, image: cpPortraitUpdates[cp.id].image, imageFit: 'contain', imageCaption: {zh:'演员合照',en:'Cast portrait',th:'ภาพนักแสดง'} } : work), upcoming: [...(cp.upcoming || []), ...(cpProjectUpdates[cp.id] || [])], events: cpEventUpdates[cp.id] || cp.events, members: cp.members.map(enrichMember) })).map(addGmmtvNextProjects).map(addDecemberCredits);
+].map(addSharedWorks).map(addOct16SharedWorks).map(completeShadesRelationship).map(cp => ({ ...cp, ...cpPortraitUpdates[cp.id], works: cp.works.map(work => work.relationship === 'supporting' && cpPortraitUpdates[cp.id] ? { ...work, image: cpPortraitUpdates[cp.id].image, imageFit: 'contain', imageCaption: {zh:'演员合照',en:'Cast portrait',th:'ภาพนักแสดง'} } : work), upcoming: [...(cp.upcoming || []), ...(cpProjectUpdates[cp.id] || [])], events: cpEventUpdates[cp.id] || cp.events, members: cp.members.map(enrichMember) })).map(addGmmtvNextProjects).map(addDecemberCredits).map(resolveScheduledWorks);
 
 export function findCp(id) { return cpProfiles.find((cp) => cp.id === id); }
 export function cpsForWork(id) { return relatedCpsForWork(cpProfiles, id); }

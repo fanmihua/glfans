@@ -1674,9 +1674,9 @@ export const archiveDramas = [
     "title": "Built in Love",
     "titleEn": "Built in Love",
     "startDate": "2026-10-21",
-    "endDate": "",
+    "endDate": "2026-12-23",
     "weekday": "周三",
-    "episodes": 0,
+    "episodes": 9,
     "status": "播出中",
     "company": "Studio Wabi Sabi",
     "platforms": [
@@ -1690,7 +1690,7 @@ export const archiveDramas = [
     "focus": "50% 45%",
     "sourceUrl": "https://www.youtube.com/watch?v=3fOkgCnjv5M",
     "imageSourceUrl": "https://x.com/wabisabiTH/status/2102725466373464369",
-    "airingNote": "每周三泰国时间 20:30 于 GMM25 播出，21:30 于 WeTV 独家上线 UNCUT 版。"
+    "airingNote": "第 9 集大结局顺延至 12 月 23 日。WeTV 特别篇于 12 月 23 日开放 VIP Fast Track，12 月 30 日开放普通 VIP 观看。"
   },
   {
     "id": "love-on-hire",
@@ -1698,10 +1698,10 @@ export const archiveDramas = [
     "title": "分手代理",
     "titleEn": "Love On Hire",
     "startDate": "2026-10-22",
-    "endDate": "",
+    "endDate": "2026-12-17",
     "weekday": "周四",
-    "episodes": 0,
-    "status": "播出中",
+    "episodes": 10,
+    "status": "已完结",
     "company": "NorthStar Entertainment / COPY A BANGKOK",
     "platforms": [
       "WeTV"
@@ -1889,6 +1889,27 @@ export const archiveDramas = [
     "height": 1200,
     "focus": "50% 32%",
     "sourceUrl": "https://www.iq.com/play/buy-my-boss-episode-1-x1oxg6tyx4?lang=en_us"
+  },
+  {
+    "id": "dangerous-queen-special",
+    "year": "2026",
+    "title": "Dangerous Queen Special Edition",
+    "titleEn": "Dangerous Queen Special Edition",
+    "aliases": ["คนโปรดของควีน Special Edition", "Dangerous Queen The Series Special Edition"],
+    "startDate": "2026-12-27",
+    "endDate": "2027-02-07",
+    "weekday": "周日",
+    "episodes": 7,
+    "status": "待播",
+    "company": "S.nur Entertainment",
+    "platforms": ["YouTube"],
+    "summary": "Tangkwa 和 Nur 在特别篇中再次饰演 Queen 与 Bonita。",
+    "image": "assets/archive/posters/dangerous-queen-special.webp",
+    "width": 1280,
+    "height": 720,
+    "focus": "50% 45%",
+    "sourceUrl": "https://www.youtube.com/watch?v=6zTkAcXZIxg",
+    "imageSourceUrl": "https://i.ytimg.com/vi/6zTkAcXZIxg/maxresdefault.jpg"
   },
   {
     "id": "love-above-the-clouds",

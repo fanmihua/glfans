@@ -162,6 +162,18 @@ test('official premiere corrects a real EP1, reviews pre-premiere rows and does 
   assert.equal(result.events.find(item => item.episode === 2).date, '2026-10-24');
 });
 
+test('a verified special supersedes a misnumbered feed episode but preserves official records', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const overrides = JSON.parse(await readFile(new URL('../src/data/archive-schedule-overrides.json', import.meta.url), 'utf8'));
+  const stale = { id: 'built-in-love:ep:10', seriesId: 'built-in-love', episode: 10, kind: 'episode', date: '2026-12-30', sourceUrl: 'https://example.org/listing' };
+  const apply = event => applyOfficialScheduleOverrides({ series: [], events: [event] }, overrides).events;
+  const updated = apply(stale);
+  assert.equal(updated.some(item => item.id === stale.id), false);
+  assert.equal(updated.find(item => item.id === 'built-in-love-special:premiere').date, '2026-12-30');
+  assert.equal(updated.find(item => item.id === 'built-in-love:ep:9').date, '2026-12-23');
+  assert.ok(apply({ ...stale, sourceProvider: 'official' }).some(item => item.id === stale.id));
+});
+
 test('official short-series records preserve only the four published parts and reject incoherent times', async () => {
   const { readFile } = await import('node:fs/promises');
   const overrides = JSON.parse(await readFile(new URL('../src/data/archive-schedule-overrides.json', import.meta.url), 'utf8'));

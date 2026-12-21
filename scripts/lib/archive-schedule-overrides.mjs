@@ -56,6 +56,11 @@ export function applyOfficialScheduleOverrides(data, overrides) {
       events.set(id, { ...event, needsReview: true, reviewReason: 'Date precedes the officially confirmed premiere.' });
     }
   }
+  // Replace a misnumbered feed entry only when its reviewed replacement exists.
+  for (const { id, replaces } of overrides.events) {
+    const previous = events.get(replaces);
+    if (previous && events.has(id) && !sourceIsOfficial(previous)) events.delete(replaces);
+  }
   data.series = [...series.values()];
   data.events = [...events.values()].sort((a, b) => a.date.localeCompare(b.date)
     || (a.airsAt || '').localeCompare(b.airsAt || '') || (a.episode || 0) - (b.episode || 0));
