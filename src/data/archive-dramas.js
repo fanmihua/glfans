@@ -1819,6 +1819,28 @@ export const archiveDramas = [
     "imageSourceUrl": "https://pbs.twimg.com/media/HWW5n_faAAAro96.jpg?name=orig"
   },
   {
+    "id": "debut-my-beat",
+    "year": "2026",
+    "title": "你是我的心跳律动",
+    "titleEn": "Debut My Beat",
+    "aliases": ["你是我的心跳律動", "จังหวะหัวใจกลายเป็นเธอ"],
+    "startDate": "2026-11-14",
+    "endDate": "2026-11-14",
+    "weekday": "周六",
+    "episodes": 52,
+    "status": "已完结",
+    "company": "XEBIS Entertainment",
+    "platforms": ["iQIYI"],
+    "summary": "曾在高中比赛中闹翻的 Claire 和 Sol，在唱片公司的出道训练营重逢。两人被分到一组，得重新学会跟上彼此的节拍。全剧 52 集。",
+    "airingNote": "竖屏短剧，11 月 14 日在爱奇艺全集上线。",
+    "image": "assets/archive/posters/debut-my-beat.webp",
+    "width": 1080,
+    "height": 608,
+    "focus": "62% 40%",
+    "sourceUrl": "https://workpointworldwide.com/project/debut-my-beat/",
+    "imageSourceUrl": "https://pic1.iqiyipic.com/image/20261112/ed/bd/a_101786264_m_601_en_1080_608.jpg"
+  },
+  {
     "id": "shock-me-girls-season-2",
     "year": "2026",
     "title": "Shock Me Girls Season 2",

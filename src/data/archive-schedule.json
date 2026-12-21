@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T02:08:10.269Z",
+  "checkedAt": "2026-12-21T02:21:05.545Z",
   "source": "GL Spotlight",
   "sourceTimeZone": "Asia/Bangkok",
   "coverage": [
@@ -570,6 +570,18 @@
       "premiereDate": "2026-12-30",
       "sourceUrl": "https://x.com/SOHartist/status/2133064577638089165",
       "checkedAt": "2026-12-21T02:08:10.269Z",
+      "sourceProvider": "official"
+    },
+    {
+      "id": "debut-my-beat",
+      "name": "Debut My Beat",
+      "network": "iQIYI",
+      "platforms": [
+        "iQIYI"
+      ],
+      "premiereDate": "2026-11-14",
+      "sourceUrl": "https://www.iq.com/album/debut-my-beat-2026-1w4tnn4mwvl?lang=en_us",
+      "checkedAt": "2026-12-21T02:21:05.545Z",
       "sourceProvider": "official"
     }
   ],
@@ -1654,6 +1666,18 @@
       "checkedAt": "2026-11-02T02:06:53.183Z",
       "needsReview": false,
       "sourceProvider": "official"
+    },
+    {
+      "id": "debut-my-beat:premiere",
+      "seriesId": "debut-my-beat",
+      "kind": "premiere",
+      "episode": null,
+      "date": "2026-11-14",
+      "airsAt": null,
+      "sourceProvider": "official",
+      "sourceUrl": "https://www.iq.com/album/%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E5%BF%83%E8%B7%B3%E5%BE%8B%E5%8A%A8-2026-1w4tnn4mwvl?lang=zh_cn",
+      "checkedAt": "2026-12-21T02:21:05.545Z",
+      "needsReview": false
     },
     {
       "id": "under-her-rules:ep:2",

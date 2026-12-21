@@ -1,5 +1,6 @@
 // Names are identifiers, not prose. Unverified names keep their source spelling.
 export const verifiedSeries = [
+  { id: 'debut-my-beat', zh: '你是我的心跳律动', en: 'Debut My Beat', th: 'จังหวะหัวใจกลายเป็นเธอ', aliases: ['你是我的心跳律动', '你是我的心跳律動', 'Debut My Beat', 'จังหวะหัวใจกลายเป็นเธอ'], source: 'https://www.iq.com/album/%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E5%BF%83%E8%B7%B3%E5%BE%8B%E5%8A%A8-2026-1w4tnn4mwvl?lang=zh_cn' },
   { id: 'dangerous-queen-special', en: 'Dangerous Queen Special Edition', th: 'คนโปรดของควีน Special Edition', aliases: ['Dangerous Queen Special Edition', 'Dangerous Queen The Series Special Edition', 'คนโปรดของควีน Special Edition'], source: 'https://www.youtube.com/watch?v=6zTkAcXZIxg' },
   { id: 'b-friend', zh: '忘情之谊', en: 'B.Friend Series', th: 'เจตนา (ไม่) ลืม', aliases: ['忘情之谊', 'B.Friend', 'B.Friend Series (Uncut Ver.)', 'เจตนา (ไม่) ลืม'], source: 'https://wetv.vip/zh-cn/play/1o1z21xk3ehu6j5' },
   {"id":"shock-me-girls","en":"Shock Me Girls","th":"รักช็อตใจ ยัยช็อตฟีล","aliases":["Shock Me Girls","รักช็อตใจ ยัยช็อตฟีล"],"source":"https://www.tiktok.com/@shockmegirls.official/video/7611863842435468561"},

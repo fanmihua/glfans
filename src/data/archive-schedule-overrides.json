@@ -4,6 +4,15 @@
   "unconfirmedPremieres": [],
   "series": [
     {
+      "id": "debut-my-beat",
+      "name": "Debut My Beat",
+      "network": "iQIYI",
+      "platforms": ["iQIYI"],
+      "premiereDate": "2026-11-14",
+      "sourceUrl": "https://www.iq.com/album/debut-my-beat-2026-1w4tnn4mwvl?lang=en_us",
+      "checkedAt": "2026-12-21T02:21:05.545Z"
+    },
+    {
       "id": "shock-me-girls-season-2",
       "name": "Shock Me Girls Season 2",
       "network": "TikTok",
@@ -197,6 +206,18 @@
     }
   ],
   "events": [
+    {
+      "id": "debut-my-beat:premiere",
+      "seriesId": "debut-my-beat",
+      "kind": "premiere",
+      "episode": null,
+      "date": "2026-11-14",
+      "airsAt": null,
+      "sourceProvider": "official",
+      "sourceUrl": "https://www.iq.com/album/%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E5%BF%83%E8%B7%B3%E5%BE%8B%E5%8A%A8-2026-1w4tnn4mwvl?lang=zh_cn",
+      "checkedAt": "2026-12-21T02:21:05.545Z",
+      "needsReview": false
+    },
     {
       "id": "under-her-rules:premiere",
       "seriesId": "under-her-rules",
